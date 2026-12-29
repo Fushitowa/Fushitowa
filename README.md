@@ -234,7 +234,7 @@ Exploring interactive worlds, gameplay mechanics, player experiences, and the sy
 
 ---
 
-## Featured Quests
+## Featured Projects
 
 <table>
 <tr>
