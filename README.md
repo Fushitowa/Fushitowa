@@ -23,13 +23,17 @@
 
 I am an aspiring Software Developer and currently a student with a strong passion for web and application development. I focus on creating modern, responsive, and user-friendly digital solutions while continuously expanding my technical knowledge. I enjoy solving problems, exploring emerging technologies, and turning creative ideas into functional applications. Committed to continuous learning and growth, I aim to develop innovative solutions and build a successful career in software development.
 
-## ![What I Build](https://img.shields.io/badge/⌘-BUILD-172B45?style=flat-square&labelColor=26384D) What I Build
+## ![What I Build](https://img.shields.io/badge/⌘-BUILD-172B45?style=flat-square&labelColor=26384D)
 
 <div align="center"><sub>DEVELOPMENT FOCUS</sub></div>
 
-| Web Development | Software Development |
+| Web & App Development | Game Development |
 |:--|:--|
-| Responsive interfaces, full-stack apps, and business platforms. | Desktop applications, database-driven systems, and AI integrations. |
+| Building modern, responsive applications and practical digital tools. | Creating interactive experiences through game design and development. |
+
+| AI Engineering | Animation |
+|:--|:--|
+| Exploring AI technologies and integrating intelligent features into applications. | Bringing ideas and characters to life through animation. |
 
 ## ![Technical Skills](https://img.shields.io/badge/⌬-SKILLS-172B45?style=flat-square&labelColor=26384D) Technical Skills
 
