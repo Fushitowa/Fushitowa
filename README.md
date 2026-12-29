@@ -1,76 +1,126 @@
-<!-- ===================================================== -->
-<!--                    FUSHI PROFILE                     -->
-<!-- ===================================================== -->
+<!-- ========================================================= -->
+<!--              FUSHI - ISEKAI DEVELOPER PROFILE              -->
+<!-- ========================================================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,50:102D5A,100:007BFF&height=220&section=header&text=FUSHI&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20SOFTWARE%20DEVELOPER&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,35:240046,70:5A189A,100:00B4D8&height=260&section=header&text=KENT%20%7C%20FUSHI&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20SOFTWARE%20ENGINEER&descSize=15&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile.;Building+modern+digital+experiences.;Developing+websites+and+software.;Turning+ideas+into+reality." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=21&duration=3000&pause=1200&color=C8A2FF&center=true&vCenter=true&width=750&lines=Welcome+to+my+Realm.;Where+Code+Meets+Imagination.;Building+Digital+Worlds+One+Line+at+a+Time.;A+Developer+Forging+His+Own+Legend." alt="Animated Introduction"/>
 
 <br/><br/>
 
 <a href="https://github.com/Fushitowa">
-<img src="https://komarev.com/ghpvc/?username=Fushitowa&label=PROFILE+VIEWS&color=007BFF&style=for-the-badge" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=Fushitowa&label=SOULS+WHO+VISITED&color=7B2CBF&style=for-the-badge" alt="Profile Views"/>
 </a>
 
 <a href="https://github.com/Fushitowa?tab=followers">
-<img src="https://img.shields.io/github/followers/Fushitowa?label=FOLLOWERS&style=for-the-badge&color=0969DA&logo=github" alt="GitHub Followers"/>
+<img src="https://img.shields.io/github/followers/Fushitowa?label=GUILD+FOLLOWERS&style=for-the-badge&color=5A189A&logo=github" alt="GitHub Followers"/>
 </a>
 
 <a href="https://github.com/Fushitowa?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-Explore-007BFF?style=for-the-badge&logo=github" alt="Repositories"/>
+<img src="https://img.shields.io/badge/PROJECTS-EXPLORE-00B4D8?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
 </a>
+
+<br/><br/>
+
+*An adventurer in the world of technology, crafting digital experiences through code.*
 
 </div>
 
 ---
 
-## <img src="https://img.icons8.com/ios-glyphs/30/58A6FF/user-male-circle.png" width="23" align="center"/> About Me
+## <img src="https://img.icons8.com/fluency/48/magic-wand.png" width="27" align="center"/> About Me
 
-I'm **Fushi**, an IT student and aspiring developer passionate about building modern websites, developing software solutions, and exploring innovative technologies.
+I'm **Kent**, also known as **Fushi** in the development community — a passionate Web and Software Developer, currently pursuing my studies at **ACLC College of Bukidnon**.
 
-I enjoy transforming ideas into functional digital experiences through clean code, thoughtful design, and continuous learning.
+I'm dedicated to building innovative, scalable, and user-focused digital solutions while continuously developing my skills in software engineering and modern technologies.
 
-My focus is on developing practical solutions that combine functionality, usability, and modern technology.
+I specialize in developing modern web applications, full-stack systems, business management platforms, and AI-powered applications. I combine technical problem-solving, creative thinking, and modern UI/UX principles to transform ideas into practical software solutions.
 
-- IT student with a strong interest in software development.
-- Focused on web development and modern digital experiences.
-- Interested in building responsive and user-friendly applications.
-- Exploring software engineering, programming, and development tools.
-- Continuously improving my technical and problem-solving skills.
-- Open to learning, collaboration, and interesting development projects.
+As a student developer, I believe that learning goes beyond the classroom. I continuously challenge myself through hands-on projects, experimenting with new technologies, and building applications that address real-world needs.
 
-> "Building today. Innovating tomorrow."
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&size=16&duration=3500&pause=1500&color=00B4D8&center=true&vCenter=true&width=650&lines=Explore.+Experiment.+Create.;Every+great+creation+begins+with+an+idea." alt="Developer Philosophy"/>
+
+</div>
 
 ---
 
-## <img src="https://img.icons8.com/ios-glyphs/30/58A6FF/code.png" width="23" align="center"/> Development Expertise
+## <img src="https://img.icons8.com/fluency/48/sword.png" width="27" align="center"/> Development Expertise
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Web Development
+<div align="center">
 
-- Responsive website development
-- Frontend development
-- HTML and CSS implementation
-- JavaScript functionality
-- User interface development
-- Website optimization
+### <img src="https://img.icons8.com/fluency/48/web.png" width="22" align="center"/> Web Development
+
+</div>
+
+- Modern web application development
+- Full-stack application development
+- Responsive website interfaces
+- Frontend architecture and development
+- Backend systems and API integration
+- Database-driven applications
+- UI/UX design and implementation
+- Business management platforms
 
 </td>
 <td width="50%" valign="top">
 
-### Software Development
+<div align="center">
 
-- Programming fundamentals
+### <img src="https://img.icons8.com/fluency/48/code.png" width="22" align="center"/> Software Development
+
+</div>
+
 - Application development
-- Problem-solving
-- Code organization
-- Debugging and testing
-- Continuous software improvement
+- Software architecture fundamentals
+- System development and integration
+- Database management
+- Programming and problem-solving
+- Debugging and optimization
+- Scalable application development
+- Version control and collaboration
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### <img src="https://img.icons8.com/fluency/48/artificial-intelligence.png" width="22" align="center"/> AI Engineering
+
+</div>
+
+- AI-powered application development
+- AI API integration
+- Intelligent application features
+- Virtual assistant concepts
+- AI-driven user experiences
+- Exploring automation technologies
+
+</td>
+<td width="50%" valign="top">
+
+<div align="center">
+
+### <img src="https://img.icons8.com/fluency/48/controller.png" width="22" align="center"/> Game Development
+
+</div>
+
+- Game development exploration
+- Interactive application concepts
+- Game logic and programming
+- Creative digital experiences
+- Exploring game development technologies
+- Interactive interface design
 
 </td>
 </tr>
@@ -78,162 +128,169 @@ My focus is on developing practical solutions that combine functionality, usabil
 
 ---
 
-## <img src="https://img.icons8.com/ios-glyphs/30/58A6FF/maintenance.png" width="23" align="center"/> Technologies & Tools
+## <img src="https://img.icons8.com/fluency/48/scroll.png" width="27" align="center"/> Tech Stack & Tools
 
-### Programming Languages
-
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java,c&theme=dark" alt="Programming Languages"/>
-
-</div>
-
-### Development Environment & Platforms
-
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,windows,linux&theme=dark" alt="Development Tools"/>
-
-</div>
-
-### Technology Stack
+*The technologies and tools I use to bring digital ideas into reality.*
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+### Programming Languages & Frameworks
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,java,c,react,svelte,nodejs,express&theme=dark&perline=6" alt="Programming Languages and Frameworks"/>
+
+<br/><br/>
+
+### Development Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,windows,linux,npm,figma&theme=dark&perline=6" alt="Development Tools and Platforms"/>
 
 </div>
 
 ---
 
-## <img src="https://img.icons8.com/ios-glyphs/30/58A6FF/combo-chart.png" width="23" align="center"/> GitHub Analytics
+## <img src="https://img.icons8.com/fluency/48/treasure-chest.png" width="27" align="center"/> Featured Projects
+
+*Every project is another world built through imagination, experimentation, and engineering.*
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fushitowa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub Statistics"/>
+### I. Amaya POS
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fushitowa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most Used Languages"/>
+<a href="https://github.com/Fushitowa/amaya">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Fushitowa&repo=amaya&theme=tokyonight&bg_color=10002B&title_color=C8A2FF&icon_color=00B4D8&text_color=E0D0FF&hide_border=true" alt="Amaya POS"/>
+</a>
+
+A Point-of-Sale system designed to streamline sales transactions and business operations.
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Fushitowa&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Contribution Streak"/>
+### II. Arisa AI
 
-</div>
+<a href="https://github.com/Fushitowa/Arisa">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Fushitowa&repo=Arisa&theme=tokyonight&bg_color=10002B&title_color=C8A2FF&icon_color=00B4D8&text_color=E0D0FF&hide_border=true" alt="Arisa AI"/>
+</a>
 
----
+An AI-powered virtual companion project exploring interactive personalities and expressions.
 
-## <img src="https://img.icons8.com/ios-glyphs/30/58A6FF/trophy.png" width="23" align="center"/> GitHub Achievements
+<br/>
 
-<div align="center">
+### III. Foreverly
 
-<img src="https://github-profile-trophy.vercel.app/?username=Fushitowa&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub Trophies"/>
+<a href="https://github.com/Fushitowa/Foreverly">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Fushitowa&repo=Foreverly&theme=tokyonight&bg_color=10002B&title_color=C8A2FF&icon_color=00B4D8&text_color=E0D0FF&hide_border=true" alt="Foreverly"/>
+</a>
 
-</div>
+A wedding booking and management system featuring dedicated customer and administrator portals.
 
----
+<br/>
 
-## <img src="https://img.icons8.com/ios-glyphs/30/58A6FF/rocket.png" width="23" align="center"/> Featured Projects
+### IV. MediTrack 2.0
 
-I believe the best way to demonstrate development skills is through practical projects.
+<a href="https://github.com/Fushitowa/Meditrack_2.0">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Fushitowa&repo=Meditrack_2.0&theme=tokyonight&bg_color=10002B&title_color=C8A2FF&icon_color=00B4D8&text_color=E0D0FF&hide_border=true" alt="MediTrack 2.0"/>
+</a>
 
-Here you can explore my repositories, experiments, and development work.
+A healthcare management platform for medical appointments, checkups, surgeries, and related medical services.
 
-<div align="center">
+<br/>
+
+### V. WildBound
+
+<a href="https://github.com/Fushitowa/WildBound">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Fushitowa&repo=WildBound&theme=tokyonight&bg_color=10002B&title_color=C8A2FF&icon_color=00B4D8&text_color=E0D0FF&hide_border=true" alt="WildBound"/>
+</a>
+
+Explore the repository for more details about this project.
+
+<br/><br/>
 
 <a href="https://github.com/Fushitowa?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_MY_PROJECTS-007BFF?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects"/>
+<img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-7B2CBF?style=for-the-badge&logo=github&logoColor=white" alt="All Repositories"/>
 </a>
 
 </div>
 
-### Project Categories
+---
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## <img src="https://img.icons8.com/fluency/48/trophy.png" width="27" align="center"/> Development Milestones
 
-**Web Development**
+My journey as a developer is built on continuous learning, experimentation, and turning ideas into functional software. Every project represents a new challenge, a new skill, and another step toward becoming a better software engineer.
 
-Websites, responsive interfaces, and frontend experiments.
+### <img src="https://img.icons8.com/fluency/48/rocket.png" width="22" align="center"/> Project Milestones
 
-</td>
-<td width="50%" valign="top">
+- [x] **MediTrack** – Developed a healthcare management platform for medical appointments, checkups, surgeries, and related medical services.
+- [x] **Foreverly** – Built a wedding booking and management system with dedicated customer and administrator portals.
+- [x] **Amaya POS** – Developed a Point-of-Sale system focused on streamlining sales transactions and business operations.
+- [x] **Arisa AI** – Explored AI-powered virtual companion development with interactive personalities and expressions.
 
-**Software Development**
+### <img src="https://img.icons8.com/fluency/48/brain.png" width="22" align="center"/> Technical Growth
 
-Programming projects, applications, and software experiments.
+- [x] Gained hands-on experience in web and software development.
+- [x] Explored frontend and backend application development.
+- [x] Developed practical database-driven applications.
+- [x] Worked on modern UI/UX design and responsive interfaces.
+- [x] Explored AI integration and intelligent application features.
+- [x] Gained experience with Git and GitHub for version control.
+- [x] Started deploying applications using Vercel.
+- [ ] Further improve software architecture and application scalability.
+- [ ] Expand expertise in cloud technologies and backend engineering.
+- [ ] Build more advanced AI-powered applications.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### <img src="https://img.icons8.com/fluency/48/compass.png" width="22" align="center"/> Future Milestones
 
-**Personal Projects**
+- [ ] Build and launch more production-ready applications.
+- [ ] Develop advanced full-stack software solutions.
+- [ ] Strengthen skills in system architecture and software engineering.
+- [ ] Explore more AI and automation technologies.
+- [ ] Contribute to open-source projects.
+- [ ] Collaborate with other developers and technology professionals.
+- [ ] Establish a strong professional portfolio.
+- [ ] Become a professional Software Engineer.
 
-Independent projects created to explore ideas and improve skills.
+### <img src="https://img.icons8.com/fluency/48/star.png" width="22" align="center"/> My Journey
 
-</td>
-<td width="50%" valign="top">
+<div align="center">
 
-**Learning & Experiments**
+**Every project is a milestone. Every challenge is an opportunity to grow.**
 
-Technical experiments, prototypes, and programming practice.
+I'm Kent, also known as Fushi. As a student at ACLC College of Bukidnon, I'm continuously learning, creating, and developing software that brings ideas to life.
 
-</td>
-</tr>
-</table>
+*The journey doesn't end with what I've built. It continues with what I have yet to create.*
+
+</div>
 
 ---
 
-## <img src="https://img.icons8.com/ios-glyphs/30/58A6FF/flag.png" width="23" align="center"/> My Milestones
+## <img src="https://img.icons8.com/fluency/48/analytics.png" width="27" align="center"/> Developer Statistics
 
-A record of my development journey and goals.
+<div align="center">
 
-| Milestone | Achievement | Status |
-|:---|:---|:---:|
-| 01 | Started my programming journey | In Progress |
-| 02 | Created my GitHub profile | Completed |
-| 03 | Explored web development | In Progress |
-| 04 | Learned Git and GitHub | In Progress |
-| 05 | Built and published personal projects | In Progress |
-| 06 | Developed complete web applications | Planned |
-| 07 | Contributed to open-source projects | Planned |
-| 08 | Expanded my professional development portfolio | Planned |
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fushitowa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=10002B&title_color=C8A2FF&icon_color=00B4D8&text_color=E0D0FF" alt="GitHub Statistics"/>
 
-### Development Goals
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fushitowa&layout=compact&theme=tokyonight&hide_border=true&bg_color=10002B&title_color=C8A2FF&text_color=E0D0FF" alt="Most Used Languages"/>
 
-- [ ] Improve frontend development capabilities.
-- [ ] Strengthen software development fundamentals.
-- [ ] Build responsive and functional websites.
-- [ ] Develop complete software applications.
-- [ ] Learn additional modern development technologies.
-- [ ] Publish more projects on GitHub.
-- [ ] Explore open-source collaboration.
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=Fushitowa&theme=tokyonight&hide_border=true&background=10002B&ring=C8A2FF&fire=00B4D8&currStreakLabel=C8A2FF" alt="Contribution Streak"/>
+
+</div>
 
 ---
 
-## <img src="https://img.icons8.com/ios-glyphs/30/58A6FF/briefcase.png" width="23" align="center"/> Let's Work Together
+## <img src="https://img.icons8.com/fluency/48/handshake.png" width="27" align="center"/> Connect With Me
 
-I'm interested in connecting with developers, collaborating on projects, and exploring opportunities to build useful digital solutions.
+Interested in collaborating, discussing development ideas, or exploring potential opportunities?
 
-Whether it's web development, software projects, or creative technical ideas, I'm always interested in learning and growing through meaningful collaboration.
+Feel free to explore my repositories and connect with me through GitHub.
 
 <div align="center">
 
 <a href="https://github.com/Fushitowa">
-<img src="https://img.shields.io/badge/GitHub-Fushitowa-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-FUSHITOWA-7B2CBF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="https://github.com/Fushitowa?tab=repositories">
-<img src="https://img.shields.io/badge/Explore-My_Projects-007BFF?style=for-the-badge&logo=github" alt="Explore Projects"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-EXPLORE%20PROJECTS-00B4D8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
 
 </div>
@@ -242,10 +299,12 @@ Whether it's web development, software projects, or creative technical ideas, I'
 
 <div align="center">
 
-### Thank you for visiting my profile.
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=18&duration=3500&pause=1500&color=C8A2FF&center=true&vCenter=true&width=650&lines=The+next+chapter+is+yet+to+be+written.;The+greatest+creation+is+still+ahead.;Thanks+for+visiting+my+realm." alt="Closing Message"/>
 
-**Learn. Develop. Create. Innovate.**
+<br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,50:102D5A,100:007BFF&height=130&section=footer" width="100%" />
+*Forging ideas into reality, one line of code at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,35:240046,70:5A189A,100:00B4D8&height=150&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
