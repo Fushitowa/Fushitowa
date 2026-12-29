@@ -149,7 +149,7 @@ Exploring AI technologies and integrating intelligent features into applications
 
 ---
 
-## ![GitHub Stats](https://img.shields.io/badge/▤-GITHUB_STATS-172B45?style=flat-square&labelColor=26384D) GitHub Stats
+## ![GitHub Stats](https://img.shields.io/badge/▤-GITHUB_STATS-172B45?style=flat-square&labelColor=26384D)
 
 <div align="center"><sub>DEVELOPER ACTIVITY  /  CONTRIBUTIONS</sub></div>
 
