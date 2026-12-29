@@ -1,106 +1,129 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">Fushitowa — Arcane Developer Codex</title>
-<desc id="desc">A midnight-blue isekai fantasy banner with an animated magic circle, rotating runes, pulsing energy, drifting particles, and a spell-casting light sweep.</desc>
+<title id="title">Fushitowa — Fantasy Developer Banner</title>
+<desc id="desc">A midnight fantasy scene with crossed enchanted swords, a glowing spell circle, and a dragon breathing fire. The original profile text remains centered.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#050D1C"/><stop offset=".48" stop-color="#0B2340"/><stop offset="1" stop-color="#173F68"/>
+    <stop stop-color="#050D1C"/><stop offset=".5" stop-color="#0B2340"/><stop offset="1" stop-color="#173F68"/>
   </linearGradient>
   <linearGradient id="silver" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#A8C7E5"/><stop offset=".5" stop-color="#F1F7FF"/><stop offset="1" stop-color="#8EB9E2"/>
+    <stop stop-color="#A8C7E5"/><stop offset=".5" stop-color="#F1F7FF"/><stop offset="1" stop-color="#8EB9E2"/>
   </linearGradient>
-  <linearGradient id="mana" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#B9E5FF"/><stop offset=".5" stop-color="#58B8FF"/><stop offset="1" stop-color="#3978D8"/>
+  <linearGradient id="blade" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#4B83B4"/><stop offset=".48" stop-color="#E0F3FF"/><stop offset="1" stop-color="#5595C8"/>
   </linearGradient>
-  <radialGradient id="aura">
-    <stop offset="0" stop-color="#4CAFFF" stop-opacity=".30"/><stop offset=".55" stop-color="#2878C8" stop-opacity=".12"/><stop offset="1" stop-color="#2878C8" stop-opacity="0"/>
+  <linearGradient id="fire" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#FF642E" stop-opacity=".3"/><stop offset=".5" stop-color="#FF8B3D"/><stop offset=".82" stop-color="#FFD36B"/><stop offset="1" stop-color="#FFF4C2"/>
+  </linearGradient>
+  <radialGradient id="swordAura">
+    <stop stop-color="#3D9FEA" stop-opacity=".24"/><stop offset=".65" stop-color="#2878C8" stop-opacity=".08"/><stop offset="1" stop-color="#2878C8" stop-opacity="0"/>
   </radialGradient>
-  <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
-    <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
-  <filter id="wideGlow" x="-100%" y="-100%" width="300%" height="300%">
-    <feGaussianBlur stdDeviation="17"/>
+  <filter id="fireGlow" x="-60%" y="-80%" width="220%" height="260%">
+    <feGaussianBlur stdDeviation="7" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
-  <path id="orbit" d="M0,-112 A112,112 0 1,1 0,112 A112,112 0 1,1 0,-112"/>
 </defs>
 <style>
-  .circle-spin{transform-origin:980px 151px;animation:rotate 34s linear infinite}
-  .circle-reverse{transform-origin:980px 151px;animation:rotateBack 23s linear infinite}
-  .pulse{transform-origin:980px 151px;animation:pulse 3.8s ease-in-out infinite}
-  .mana-line{stroke-dasharray:18 14;animation:flow 8s linear infinite}
-  .spark{animation:twinkle 2.8s ease-in-out infinite}
-  .rise{animation:rise 7s ease-in-out infinite}
-  .sweep{animation:sweep 6s ease-in-out infinite}
-  @keyframes rotate{to{transform:rotate(360deg)}}
-  @keyframes rotateBack{to{transform:rotate(-360deg)}}
-  @keyframes pulse{0%,100%{opacity:.34;transform:scale(.94)}50%{opacity:.9;transform:scale(1.06)}}
+  .seal-spin{transform-origin:220px 157px;animation:spin 34s linear infinite}
+  .seal-back{transform-origin:220px 157px;animation:spinBack 25s linear infinite}
+  .seal-pulse{transform-origin:220px 157px;animation:pulse 3.8s ease-in-out infinite}
+  .fire-breath{animation:breath 1.15s ease-in-out infinite alternate}
+  .ember{animation:ember 1.8s ease-in-out infinite}
+  .star{animation:twinkle 2.6s ease-in-out infinite}
+  .wing-glow{animation:wing 4.2s ease-in-out infinite}
+  .flow{stroke-dasharray:16 16;animation:flow 9s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes spinBack{to{transform:rotate(-360deg)}}
+  @keyframes pulse{0%,100%{opacity:.38;transform:scale(.94)}50%{opacity:.86;transform:scale(1.04)}}
+  @keyframes breath{0%{opacity:.72}100%{opacity:1}}
+  @keyframes ember{0%,100%{opacity:.2}50%{opacity:1}}
+  @keyframes twinkle{0%,100%{opacity:.2}50%{opacity:.95}}
+  @keyframes wing{0%,100%{opacity:.52}50%{opacity:.9}}
   @keyframes flow{to{stroke-dashoffset:-160}}
-  @keyframes twinkle{0%,100%{opacity:.18}50%{opacity:1}}
-  @keyframes rise{0%{transform:translateY(18px);opacity:0}25%{opacity:.9}75%{opacity:.65}100%{transform:translateY(-34px);opacity:0}}
-  @keyframes sweep{0%,12%{transform:translateX(-220px);opacity:0}35%{opacity:.75}65%{opacity:.35}88%,100%{transform:translateX(260px);opacity:0}}
-  @media (prefers-reduced-motion:reduce){.circle-spin,.circle-reverse,.pulse,.mana-line,.spark,.rise,.sweep{animation:none}}
+  @media(prefers-reduced-motion:reduce){.seal-spin,.seal-back,.seal-pulse,.fire-breath,.ember,.star,.wing-glow,.flow{animation:none}}
 </style>
 
 <rect width="1200" height="360" fill="url(#bg)"/>
 <path d="M0 0H1200V218C1010 264 845 217 650 248C420 284 205 234 0 270Z" fill="#061326" opacity=".42"/>
-<ellipse cx="980" cy="151" rx="190" ry="180" fill="url(#aura)" class="pulse"/>
-<ellipse cx="980" cy="151" rx="132" ry="132" fill="#3E9BEB" opacity=".10" filter="url(#wideGlow)"/>
-
-<!-- Arcane summoning seal -->
-<g class="circle-spin" fill="none" stroke="url(#mana)" stroke-width="1.25" opacity=".68">
-  <circle cx="980" cy="151" r="116" stroke-dasharray="2 7"/>
-  <circle cx="980" cy="151" r="102" stroke-dasharray="34 8 3 8"/>
-  <circle cx="980" cy="151" r="78" stroke-dasharray="2 5"/>
-  <path d="M980 29L1001 119L1098 151L1001 183L980 273L959 183L862 151L959 119Z"/>
-  <path d="M980 51L1008 123L1080 151L1008 179L980 251L952 179L880 151L952 123Z"/>
-  <path d="M980 35V267M864 151H1096M898 69L1062 233M1062 69L898 233" opacity=".42"/>
-  <path d="M980 22l7 17-7-5-7 5zM1109 151l-17 7 5-7-5-7zM980 280l-7-17 7 5 7-5zM851 151l17-7-5 7 5 7z" fill="#B8E4FF"/>
-</g>
-<g class="circle-reverse" fill="none" stroke="#A7D9FF" stroke-width="1" opacity=".52">
-  <circle cx="980" cy="151" r="88" stroke-dasharray="1 11"/>
-  <path d="M980 63l8 17-8-4-8 4zM1068 151l-17 8 4-8-4-8zM980 239l-8-17 8 4 8-4zM892 151l17-8-4 8 4 8z"/>
-</g>
-<g fill="#C7E9FF" font-family="serif" font-size="13" text-anchor="middle" opacity=".7" class="circle-spin">
-  <text x="980" y="16">✦</text><text x="1115" y="156">✧</text><text x="980" y="301">✦</text><text x="845" y="156">✧</text>
-</g>
-
-<!-- Star field -->
-<g fill="#C5E7FF">
-  <circle class="spark" cx="118" cy="74" r="2"/><circle class="spark" cx="185" cy="124" r="1.5" style="animation-delay:.8s"/>
-  <circle class="spark" cx="286" cy="58" r="1.7" style="animation-delay:1.4s"/><circle class="spark" cx="755" cy="72" r="2" style="animation-delay:.4s"/>
-  <circle class="spark" cx="817" cy="112" r="1.4" style="animation-delay:1.1s"/><circle class="spark" cx="1090" cy="48" r="2" style="animation-delay:.6s"/>
-  <circle class="spark" cx="1130" cy="196" r="1.5" style="animation-delay:1.7s"/><circle class="spark" cx="720" cy="180" r="1.4" style="animation-delay:2s"/>
-</g>
-<g fill="#8FD1FF" filter="url(#softGlow)">
-  <circle class="rise" cx="265" cy="250" r="2"/><circle class="rise" cx="305" cy="270" r="1.5" style="animation-delay:2s"/>
-  <circle class="rise" cx="790" cy="250" r="2" style="animation-delay:1s"/><circle class="rise" cx="835" cy="278" r="1.4" style="animation-delay:3.4s"/>
-  <circle class="rise" cx="1080" cy="250" r="1.7" style="animation-delay:2.5s"/>
-</g>
-
-<!-- Spell-casting energy sweep -->
-<g class="sweep" filter="url(#softGlow)">
-  <path d="M300 112H900" stroke="#8ED4FF" stroke-width="2" opacity=".45"/>
-  <path d="M300 112H900" stroke="#E5F6FF" stroke-width=".8" opacity=".9"/>
-</g>
-
-<!-- Fantasy horizon and mana currents -->
-<path d="M0 247C210 211 390 279 600 249C820 218 1000 272 1200 225V360H0Z" fill="#07182D"/>
-<path d="M0 267C220 229 390 294 620 264C830 236 1010 287 1200 248" fill="none" stroke="#3F9CE4" stroke-width="2" opacity=".72" class="mana-line"/>
-<path d="M0 289C230 252 405 312 635 285C850 257 1020 306 1200 272" fill="none" stroke="#9CCFF2" stroke-width="1" opacity=".25" class="mana-line"/>
+<path d="M0 250C205 214 385 279 605 250C820 221 1010 270 1200 232V360H0Z" fill="#07182D"/>
+<path d="M0 266C220 231 390 294 620 264C830 237 1015 286 1200 252" fill="none" stroke="#3F9CE4" stroke-width="2" opacity=".7" class="flow"/>
+<path d="M0 289C230 252 405 312 635 285C850 257 1020 306 1200 272" fill="none" stroke="#9CCFF2" stroke-width="1" opacity=".22" class="flow"/>
 <path d="M0 307C260 279 430 329 650 306C880 282 1040 326 1200 297" fill="none" stroke="#4E91C8" stroke-width="1" opacity=".18"/>
 
-<!-- Corner runes and framing -->
-<g stroke="#9BCFF5" stroke-opacity=".52" fill="none">
+<!-- Enchanted crossed swords -->
+<ellipse cx="220" cy="157" rx="150" ry="145" fill="url(#swordAura)" class="seal-pulse"/>
+<g class="seal-spin" fill="none" stroke="#64B9F5" stroke-width="1.2" filter="url(#glow)" opacity=".75">
+  <circle cx="220" cy="157" r="103" stroke-dasharray="2 8"/>
+  <circle cx="220" cy="157" r="91" stroke-dasharray="29 8 3 8"/>
+  <path d="M220 48L239 138L329 157L239 176L220 266L201 176L111 157L201 138Z"/>
+  <path d="M220 69L235 142L308 157L235 172L220 245L205 172L132 157L205 142Z" opacity=".55"/>
+</g>
+<g class="seal-back" fill="none" stroke="#B8E4FF" stroke-width=".9" opacity=".58">
+  <circle cx="220" cy="157" r="72" stroke-dasharray="1 7"/>
+  <path d="M220 82V232M145 157H295M167 104L273 210M273 104L167 210"/>
+</g>
+<g filter="url(#glow)" stroke="#A8D8FF" stroke-width="1.4" stroke-linejoin="round">
+  <g transform="translate(220 157) rotate(-43)">
+    <path d="M0-91L8-70L6 25L0 34L-6 25L-8-70Z" fill="url(#blade)"/>
+    <path d="M0-82V20" stroke="#F4FBFF" stroke-opacity=".75"/>
+    <path d="M-19 29L-10 25H10L19 29L15 36H-15Z" fill="#173F68"/>
+    <path d="M-5 36H5V61H-5Z" fill="#284A69"/>
+    <path d="M-6 43L6 49M-6 51L6 57" fill="none" stroke="#A9D8F7" stroke-width="1.2"/>
+    <path d="M0 60L8 67L0 74L-8 67Z" fill="#69BDF5"/>
+  </g>
+  <g transform="translate(220 157) rotate(43)">
+    <path d="M0-91L8-70L6 25L0 34L-6 25L-8-70Z" fill="url(#blade)"/>
+    <path d="M0-82V20" stroke="#F4FBFF" stroke-opacity=".75"/>
+    <path d="M-19 29L-10 25H10L19 29L15 36H-15Z" fill="#173F68"/>
+    <path d="M-5 36H5V61H-5Z" fill="#284A69"/>
+    <path d="M-6 43L6 49M-6 51L6 57" fill="none" stroke="#A9D8F7" stroke-width="1.2"/>
+    <path d="M0 60L8 67L0 74L-8 67Z" fill="#69BDF5"/>
+  </g>
+</g>
+<g fill="#C8EBFF">
+  <path class="star" d="M118 96l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/>
+  <path class="star" d="M316 208l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" style="animation-delay:1s"/>
+  <circle class="star" cx="86" cy="185" r="2"/><circle class="star" cx="352" cy="111" r="1.7" style="animation-delay:.7s"/>
+</g>
+
+<!-- Dragon, wing, and fire breath -->
+<g class="wing-glow" fill="#0D2947" stroke="#4B91C6" stroke-width="1.4" stroke-linejoin="round">
+  <path d="M922 194C892 163 884 119 896 75C914 91 932 105 944 122C952 88 979 61 1008 48C1000 82 1008 103 1027 121C1040 146 1036 177 1016 199Z"/>
+  <path d="M944 122L896 75M944 122L1008 48M944 122L1027 121M944 122L990 183" fill="none" stroke="#6EB2E3" stroke-opacity=".62"/>
+  <path d="M904 183C916 153 943 143 966 154C981 146 997 133 1003 116C1007 99 1021 91 1042 96L1063 88L1056 101L1077 108L1061 117L1042 114C1037 129 1028 139 1015 146C1027 155 1032 171 1028 183C1048 182 1064 193 1072 207L1050 211C1037 197 1026 194 1011 199C983 214 954 220 929 211C918 207 909 198 904 183Z"/>
+  <path d="M1014 99L1007 79L1026 94M1032 96L1034 77L1045 94" fill="#0D2947"/>
+  <path d="M914 194C896 209 879 214 862 207C879 204 887 193 892 181" fill="none" stroke-width="5" stroke-linecap="round"/>
+  <path d="M958 207L950 224L963 216L972 224L976 205M1007 198L1005 216L1017 207L1025 214L1025 192" fill="#0D2947"/>
+  <circle cx="1048" cy="105" r="2.6" fill="#FFD36B" stroke="#FFD36B"/>
+</g>
+<g class="fire-breath" filter="url(#fireGlow)">
+  <path d="M1064 106C1090 96 1117 77 1166 68C1153 84 1149 97 1190 103C1168 111 1159 118 1184 137C1141 127 1115 120 1063 115Z" fill="url(#fire)"/>
+  <path d="M1064 109C1091 105 1116 94 1150 88C1138 100 1140 107 1167 110C1140 115 1119 113 1082 114Z" fill="#FFD36B" opacity=".9"/>
+  <path d="M1068 110C1095 109 1114 104 1137 101C1127 108 1130 111 1146 112C1120 115 1098 114 1068 112Z" fill="#FFF4C2"/>
+</g>
+<g fill="#FFB45E">
+  <circle class="ember" cx="1100" cy="82" r="2.4"/>
+  <circle class="ember" cx="1140" cy="137" r="1.8" style="animation-delay:.6s"/>
+  <circle class="ember" cx="1170" cy="91" r="1.5" style="animation-delay:1.1s"/>
+</g>
+<path d="M880 232C925 240 968 230 1004 224M866 246C914 255 962 246 1015 236" fill="none" stroke="#3E86BD" stroke-opacity=".3" stroke-width="1"/>
+
+<!-- Original profile text retained -->
+<text x="600" y="136" text-anchor="middle" fill="url(#silver)" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="8">FUSHITOWA</text>
+<path d="M420 160H780" stroke="#8FC8F4" stroke-opacity=".72" stroke-width="1.5"/>
+<text x="600" y="201" text-anchor="middle" fill="#D6E8F8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" letter-spacing="4">WEB &amp; SOFTWARE DEVELOPER</text>
+<text x="600" y="232" text-anchor="middle" fill="#9FC3E2" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="3">BEYOND THE SOURCE CODE</text>
+
+<!-- Fine framing and ambient stars -->
+<g stroke="#9BCFF5" stroke-opacity=".48" fill="none">
   <path d="M70 42h72M70 42v25M1125 91h28m-14-14v28M70 188h42m-21-21v42"/>
   <path d="M1130 318h-72m72 0v-25"/>
 </g>
-<g fill="#A8D9FF" opacity=".85" class="spark">
-  <path d="M160 170l4 9 9 4-9 4-4 9-4-9-9-4 9-4z"/>
-  <path d="M740 48l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" style="animation-delay:1s"/>
+<g fill="#C5E7FF">
+  <circle class="star" cx="118" cy="74" r="2"/><circle class="star" cx="185" cy="124" r="1.5" style="animation-delay:.8s"/>
+  <circle class="star" cx="286" cy="58" r="1.7" style="animation-delay:1.4s"/><circle class="star" cx="755" cy="72" r="2" style="animation-delay:.4s"/>
+  <circle class="star" cx="817" cy="112" r="1.4" style="animation-delay:1.1s"/><circle class="star" cx="1090" cy="48" r="2" style="animation-delay:.6s"/>
+  <circle class="star" cx="1130" cy="196" r="1.5" style="animation-delay:1.7s"/><circle class="star" cx="720" cy="180" r="1.4" style="animation-delay:2s"/>
 </g>
-
-<!-- Title -->
-<text x="600" y="139" text-anchor="middle" fill="url(#silver)" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="8">FUSHITOWA</text>
-<path d="M420 163H780" stroke="#8FC8F4" stroke-opacity=".72" stroke-width="1.5"/>
-<text x="600" y="204" text-anchor="middle" fill="#D6E8F8" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="600" letter-spacing="4">WEB &amp; SOFTWARE DEVELOPER</text>
-<text x="600" y="235" text-anchor="middle" fill="#9FC3E2" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="3">BEYOND THE SOURCE CODE</text>
 </svg>
