@@ -149,58 +149,6 @@ Exploring AI technologies and integrating intelligent features into applications
 
 ---
 
-## ![Achievements](https://img.shields.io/badge/✧-ACHIEVEMENTS-172B45?style=flat-square&labelColor=26384D) Achievements & Highlights
-
-<div align="center"><sub>MILESTONES  /  PROJECT EXPERIENCE</sub></div>
-
-<table>
-<tr>
-<td align="center" width="25%">
-
-**04**
-
-<br/>Featured Projects
-
-</td>
-<td align="center" width="25%">
-
-**Full-Stack**
-
-<br/>Application Builds
-
-</td>
-<td align="center" width="25%">
-
-**Multi-Portal**
-
-<br/>System Experience
-
-</td>
-<td align="center" width="25%">
-
-**AI + Desktop**
-
-<br/>Project Development
-
-</td>
-</tr>
-</table>
-
-- Built business, booking, healthcare, and AI-focused applications.
-- Developed admin and customer workflows with database integration.
-- Practiced frontend, backend, API, and desktop application development.
-- Continuing to strengthen software quality, architecture, and deployment skills.
-
-<div align="center">
-
-### GitHub Achievements
-
-[![GitHub achievements](https://img.shields.io/badge/VIEW_GITHUB_ACHIEVEMENTS-405A78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa?tab=achievements)
-
-</div>
-
----
-
 ## ![GitHub Stats](https://img.shields.io/badge/▤-GITHUB_STATS-172B45?style=flat-square&labelColor=26384D) GitHub Stats
 
 <div align="center"><sub>DEVELOPER ACTIVITY  /  CONTRIBUTIONS</sub></div>
