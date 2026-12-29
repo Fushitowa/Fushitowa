@@ -1,21 +1,21 @@
 
 <div align="center">
 
-# FUSHITOWA
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,30:111B46,65:35145D,100:0077B6&height=230&section=header&text=FUSHITOWA&fontSize=65&fontColor=EAF6FF&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Software%20Developer%20%7C%20IT%20Student&descSize=16&descAlignY=60" width="100%" alt="Fushitowa dark fantasy banner"/>
 
-### Web Developer | Software Developer | IT Student
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Digital+Experiences;Exploring+the+World+of+Software+Engineering;Creating+Modern+Web+and+AI+Applications;Explore.+Experiment.+Create." alt="Animated introduction"/>
 
-**Building Ideas Into Digital Experiences**
+<br/>
+
+**[GitHub Profile](https://github.com/Fushitowa)** · **[Repositories](https://github.com/Fushitowa?tab=repositories)**
 
 `Web Development` · `Software Engineering` · `AI Engineering` · `Game Development`
-
-[GitHub Profile](https://github.com/Fushitowa) · [Repositories](https://github.com/Fushitowa?tab=repositories)
 
 </div>
 
 ---
 
-## About Me
+## 〔 ABOUT ME 〕
 
 I'm **Kent**, also known as **Fushi** in the development community — a passionate Web and Software Developer, currently pursuing my studies at **ACLC College of Bukidnon**.
 
@@ -27,9 +27,9 @@ As a student developer, I believe that learning goes beyond the classroom. I con
 
 ---
 
-## Development Expertise
+## 〔 DEVELOPMENT EXPERTISE 〕
 
-| Area | Focus |
+| Specialization | Focus |
 |---|---|
 | Web Development | Responsive websites, frontend interfaces, and full-stack applications |
 | Software Development | Application logic, database-driven systems, and software solutions |
@@ -38,7 +38,7 @@ As a student developer, I believe that learning goes beyond the classroom. I con
 
 ---
 
-## Tech Stack & Tools
+## 〔 TECH STACK & TOOLS 〕
 
 Technologies and tools I work with and continue to explore:
 
@@ -60,7 +60,7 @@ Technologies and tools I work with and continue to explore:
 
 ---
 
-## Featured Projects
+## 〔 FEATURED PROJECTS 〕
 
 A selection of software and web applications developed through experimentation, problem-solving, and practical engineering.
 
@@ -74,7 +74,7 @@ A Point-of-Sale system designed to streamline sales transactions and improve bus
 
 **Category:** Business Management System
 
-**Repository:** [View Project](https://github.com/Fushitowa/amaya)
+**Repository:** [Explore Project](https://github.com/Fushitowa/amaya)
 
 </td>
 <td width="50%" valign="top">
@@ -85,7 +85,7 @@ An AI-powered virtual companion project exploring interactive personalities, exp
 
 **Category:** Artificial Intelligence
 
-**Repository:** [View Project](https://github.com/Fushitowa/Arisa)
+**Repository:** [Explore Project](https://github.com/Fushitowa/Arisa)
 
 </td>
 </tr>
@@ -98,7 +98,7 @@ A wedding booking and management system featuring dedicated customer and adminis
 
 **Category:** Web Application
 
-**Repository:** [View Project](https://github.com/Fushitowa/Foreverly)
+**Repository:** [Explore Project](https://github.com/Fushitowa/Foreverly)
 
 </td>
 <td width="50%" valign="top">
@@ -109,7 +109,7 @@ A healthcare management platform for medical appointments, checkups, surgeries, 
 
 **Category:** Healthcare Management System
 
-**Repository:** [View Project](https://github.com/Fushitowa/Meditrack_2.0)
+**Repository:** [Explore Project](https://github.com/Fushitowa/Meditrack_2.0)
 
 </td>
 </tr>
@@ -122,7 +122,7 @@ An independent development project. Visit the repository to explore its implemen
 
 **Category:** Independent Development Project
 
-**Repository:** [View Project](https://github.com/Fushitowa/WildBound)
+**Repository:** [Explore Project](https://github.com/Fushitowa/WildBound)
 
 </td>
 </tr>
@@ -130,13 +130,13 @@ An independent development project. Visit the repository to explore its implemen
 
 <div align="center">
 
-[Explore All Projects](https://github.com/Fushitowa?tab=repositories)
+[**EXPLORE ALL PROJECTS**](https://github.com/Fushitowa?tab=repositories)
 
 </div>
 
 ---
 
-## Development Milestones
+## 〔 DEVELOPMENT MILESTONES 〕
 
 My journey as a developer is built on continuous learning, experimentation, and turning ideas into functional software. Every project represents a new challenge, a new skill, and another step toward becoming a better software engineer.
 
@@ -171,29 +171,44 @@ My journey as a developer is built on continuous learning, experimentation, and 
 - [ ] Establish a strong professional portfolio.
 - [ ] Become a professional Software Engineer.
 
-### My Journey
+---
 
-**Every project is a milestone. Every challenge is an opportunity to grow.**
+## 〔 GITHUB STATISTICS 〕
 
-I'm Kent, also known as Fushi. As a student at ACLC College of Bukidnon, I'm continuously learning, creating, and developing software that brings ideas to life.
+<div align="center">
 
-*The journey doesn't end with what I've built. It continues with what I have yet to create.*
+<img src="https://github-readme-stats.vercel.app/api?username=Fushitowa&show_icons=true&theme=tokyonight&bg_color=090B1A&title_color=C8A2FF&icon_color=00B4D8&text_color=EAF6FF&border_color=24134A" height="170" alt="GitHub statistics"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fushitowa&layout=compact&theme=tokyonight&bg_color=090B1A&title_color=C8A2FF&text_color=EAF6FF&border_color=24134A" height="170" alt="Most used languages"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Fushitowa&theme=tokyonight&background=090B1A&ring=00B4D8&fire=C8A2FF&currStreakLabel=EAF6FF&sideLabels=EAF6FF&dates=8A94A6&border=24134A" width="95%" alt="GitHub contribution streak"/>
+
+</div>
 
 ---
 
-## GitHub Profile
+## 〔 CONNECT WITH ME 〕
 
-- **Username:** [@Fushitowa](https://github.com/Fushitowa)
-- **Repositories:** [Explore my projects](https://github.com/Fushitowa?tab=repositories)
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Fushitowa-15152B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa)
+
+[![Repositories](https://img.shields.io/badge/Explore%20Repositories-0077B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa?tab=repositories)
+
+</div>
 
 ---
 
 <div align="center">
 
-# FUSHITOWA
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,45:35145D,100:050816&height=130&section=footer&animation=fadeIn" width="100%" alt="Fantasy footer"/>
 
-**Building the future, one project at a time.**
+### FUSHITOWA
 
-*Designed with curiosity, creativity, and a passion for software development.*
+**Explore. Experiment. Create.**
+
+*Every project is a milestone. Every challenge is an opportunity to grow.*
+
+<sub>Building the future, one project at a time.</sub>
 
 </div>
