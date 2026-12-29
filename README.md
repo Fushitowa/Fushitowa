@@ -1,6 +1,6 @@
 <div align="center">
 
-<sub>✦ THE DEVELOPER'S CHRONICLE · ADVENTURER PROFILE ✦</sub>
+<sub>THE DEVELOPER PROFILE  /  DIGITAL CREATION</sub>
 
 # FUSHITOWA
 
@@ -12,8 +12,8 @@
 Building practical web applications, business systems, and AI-powered tools.
 
 <p>
-<a href="https://github.com/Fushitowa"><img src="https://img.shields.io/badge/GitHub-Fushitowa-111827?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<a href="https://vercel.com/"><img src="https://img.shields.io/badge/Deployment-Vercel-111827?style=for-the-badge&logo=vercel" alt="Vercel"/></a>
+<a href="https://github.com/Fushitowa"><img src="https://img.shields.io/badge/GitHub-Fushitowa-202B3A?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://vercel.com/"><img src="https://img.shields.io/badge/Deployment-Vercel-202B3A?style=for-the-badge&logo=vercel" alt="Vercel"/></a>
 
 </p>
 
@@ -23,23 +23,23 @@ Building practical web applications, business systems, and AI-powered tools.
 
 ---
 
-## ✦ About
+## ![About](https://img.shields.io/badge/◈-ABOUT-172B45?style=flat-square&labelColor=26384D) About
 
-<div align="center"><sub>━━━━━━━━━━━━━━ ✧ WHO I AM ✧ ━━━━━━━━━━━━━━</sub></div>
+<div align="center"><sub>PROFILE OVERVIEW</sub></div>
 
 I'm **Kent “Fushi”**, a student developer focused on creating useful, user-friendly software. I enjoy turning ideas into working applications and continuously improving my skills through hands-on projects.
 
-## ⚔ What I Build
+## ![What I Build](https://img.shields.io/badge/⌘-BUILD-172B45?style=flat-square&labelColor=26384D) What I Build
 
-<div align="center"><sub>THE CRAFTS OF THE GUILD</sub></div>
+<div align="center"><sub>DEVELOPMENT FOCUS</sub></div>
 
 | Web Development | Software Development |
 |:--|:--|
 | Responsive interfaces, full-stack apps, and business platforms. | Desktop applications, database-driven systems, and AI integrations. |
 
-## ✧ Technical Skills
+## ![Technical Skills](https://img.shields.io/badge/⌬-SKILLS-172B45?style=flat-square&labelColor=26384D) Technical Skills
 
-<div align="center"><sub>THE SKILL GRIMOIRE · TOOLS OF CREATION</sub></div>
+<div align="center"><sub>TECH STACK  /  DEVELOPMENT TOOLS</sub></div>
 
 **Languages**
 
@@ -59,7 +59,7 @@ I'm **Kent “Fushi”**, a student developer focused on creating useful, user-f
 ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-111827?style=flat-square&logo=express&logoColor=white)
+![Express](https://img.shields.io/badge/Express-202B3A?style=flat-square&logo=express&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 **Databases & Tools**
@@ -78,9 +78,9 @@ I'm **Kent “Fushi”**, a student developer focused on creating useful, user-f
 
 ---
 
-## 🏰 Featured Projects
+## ![Featured Projects](https://img.shields.io/badge/▣-PROJECTS-172B45?style=flat-square&labelColor=26384D) Featured Projects
 
-<div align="center"><sub>SELECTED WORKS · BUILT THROUGH CURIOSITY AND CODE</sub></div>
+<div align="center"><sub>SELECTED WORKS  /  PROJECT PORTFOLIO</sub></div>
 
 <div align="center">
 
@@ -139,15 +139,15 @@ Clinic workspaces, account management, and patient appointments.
 </tr>
 </table>
 
-[![Explore all repositories](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-1479D1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa?tab=repositories)
+[![Explore all repositories](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-405A78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa?tab=repositories)
 
 </div>
 
 ---
 
-## 🏆 Achievements & Highlights
+## ![Achievements](https://img.shields.io/badge/✧-ACHIEVEMENTS-172B45?style=flat-square&labelColor=26384D) Achievements & Highlights
 
-<div align="center"><sub>GUILD RECORD · PROGRESS EARNED THROUGH BUILDING</sub></div>
+<div align="center"><sub>MILESTONES  /  PROJECT EXPERIENCE</sub></div>
 
 <table>
 <tr>
@@ -191,37 +191,37 @@ Clinic workspaces, account management, and patient appointments.
 
 ### GitHub Achievements
 
-[![GitHub achievements](https://img.shields.io/badge/VIEW_GITHUB_ACHIEVEMENTS-1479D1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa?tab=achievements)
+[![GitHub achievements](https://img.shields.io/badge/VIEW_GITHUB_ACHIEVEMENTS-405A78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa?tab=achievements)
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## ![GitHub Stats](https://img.shields.io/badge/▤-GITHUB_STATS-172B45?style=flat-square&labelColor=26384D) GitHub Stats
 
-<div align="center"><sub>ADVENTURER'S RECORD · CONTRIBUTIONS AND ACTIVITY</sub></div>
+<div align="center"><sub>DEVELOPER ACTIVITY  /  CONTRIBUTIONS</sub></div>
 
 <div align="center">
 
-<img height="165" src="https://github-stats-extended.vercel.app/api?username=Fushitowa&show_icons=true&hide_border=true&bg_color=071426&title_color=55B7FF&text_color=DCEBFA&icon_color=55B7FF&rank_icon=github" alt="Fushitowa GitHub statistics" />
-<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fushitowa&layout=compact&hide_border=true&bg_color=071426&title_color=55B7FF&text_color=DCEBFA" alt="Fushitowa most used languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=Fushitowa&show_icons=true&hide_border=true&bg_color=071426&title_color=9FB4CC&text_color=D5DCE5&icon_color=9FB4CC&rank_icon=github" alt="Fushitowa GitHub statistics" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fushitowa&layout=compact&hide_border=true&bg_color=071426&title_color=9FB4CC&text_color=D5DCE5" alt="Fushitowa most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=Fushitowa&hide_border=true&background=071426&ring=55B7FF&fire=55B7FF&currStreakLabel=55B7FF&sideLabels=DCEBFA&dates=9CB5CC&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Fushitowa GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=Fushitowa&hide_border=true&background=071426&ring=9FB4CC&fire=9FB4CC&currStreakLabel=9FB4CC&sideLabels=D5DCE5&dates=AAB6C4&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Fushitowa GitHub contribution streak" />
 
 </div>
 
 ---
 
-## ✉ Let's Connect
+## ![Contact](https://img.shields.io/badge/↗-CONTACT-172B45?style=flat-square&labelColor=26384D) Let’s Connect
 
-<div align="center"><sub>OPEN QUESTS · COLLABORATION AND OPPORTUNITIES</sub></div>
+<div align="center"><sub>CONTACT  /  COLLABORATION</sub></div>
 
 Interested in working together, discussing a project, or sharing ideas? Feel free to reach out through my GitHub profile.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Fushitowa-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa)
-[![Projects](https://img.shields.io/badge/Portfolio-View_Projects-1479D1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-Fushitowa-202B3A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa)
+[![Projects](https://img.shields.io/badge/Portfolio-View_Projects-405A78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa?tab=repositories)
 
 <br/>
 
