@@ -120,11 +120,28 @@ Exploring interactive worlds, gameplay mechanics, player experiences, and the sy
 
 ---
 
-## Technical Arsenal
+<div align="center">
 
-*Technologies and tools explored through coursework and hands-on projects.*
+## ✦ THE GUILD CODEX · TECHNICAL ARSENAL ✦
 
-**Languages**
+*The knowledge, tools, and technologies gathered on the path of creation.*
+
+<sub>╔══════════════════════════════════════════════════════════════╗</sub>
+
+**DEVELOPER'S GRIMOIRE**  
+<sub>Skills are forged through practice. Mastery is earned through every project.</sub>
+
+</div>
+
+<table width="100%" border="1" cellpadding="14" cellspacing="0">
+<tr>
+<td width="50%" valign="top" align="center" bgcolor="#0B1930">
+
+<sub>✦ DISCIPLINE I · LANGUAGES ✦</sub>
+
+### The Languages of Creation
+
+<sub>Core languages used to shape logic, interfaces, and interactive experiences.</sub>
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -136,7 +153,14 @@ Exploring interactive worlds, gameplay mechanics, player experiences, and the sy
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 
-**Frameworks, Libraries & Runtime**
+</td>
+<td width="50%" valign="top" align="center" bgcolor="#0D1B2A">
+
+<sub>✦ DISCIPLINE II · FRAMEWORKS ✦</sub>
+
+### The Art of Application Craft
+
+<sub>Frameworks and runtimes for building responsive products and powerful applications.</sub>
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
@@ -145,14 +169,30 @@ Exploring interactive worlds, gameplay mechanics, player experiences, and the sy
 ![Express](https://img.shields.io/badge/Express-111827?style=flat-square&logo=express&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-**Databases & Backend Services**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center" bgcolor="#0D1B2A">
+
+<sub>✦ DISCIPLINE III · DATA & BACKEND ✦</sub>
+
+### The Keepers of Data
+
+<sub>Data stores and backend services that power reliable, connected systems.</sub>
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=111827)
 
-**Development & Deployment Tools**
+</td>
+<td width="50%" valign="top" align="center" bgcolor="#0B1930">
+
+<sub>✦ DISCIPLINE IV · DEVELOPMENT TOOLS ✦</sub>
+
+### The Adventurer's Toolkit
+
+<sub>Tools for building, versioning, designing, and deploying digital projects.</sub>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -162,6 +202,18 @@ Exploring interactive worlds, gameplay mechanics, player experiences, and the sy
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<sub>╚══════════════════════════════════════════════════════════════╝</sub>
+
+*Every tool is a new ability. Every project is another level.*
+
+</div>
 
 ---
 
