@@ -2,12 +2,13 @@
 
 <img src="./assets/fushitowa-header.svg" alt="Fushitowa — Web and Software Developer" width="100%"/>
 
-<sub><b>KENT “FUSHI”</b> &nbsp; · &nbsp; STUDENT DEVELOPER · ACLC COLLEGE OF BUKIDNON</sub>
+<sub><b>KENT “FUSHI”</b> &nbsp; · &nbsp; STUDENT DEVELOPER</sub>
 
 <p><sub>WEB APPLICATIONS &nbsp; ◆ &nbsp; SOFTWARE SYSTEMS &nbsp; ◆ &nbsp; AI-POWERED TOOLS</sub></p>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=Fushitowa&style=for-the-badge&color=173B63&label=PROFILE+VIEWS" alt="Profile views"/>
+  &nbsp;
   <a href="https://github.com/Fushitowa?tab=followers"><img src="https://img.shields.io/github/followers/Fushitowa?style=for-the-badge&color=173B63&label=FOLLOWERS&logo=github" alt="GitHub followers"/></a>
 </p>
 
