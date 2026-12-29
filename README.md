@@ -1,3 +1,10 @@
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td width="18" valign="top"><img src="./assets/isekai-frame-edge.svg" alt="" width="18" height="100%"/></td>
+<td valign="top">
+
+<img src="./assets/isekai-frame-rail.svg" alt="" width="100%"/>
+
 <div align="center">
 
 <img src="./assets/fushitowa-header-fantasy.svg" alt="Fushitowa — Web and Software Developer" width="100%"/>
@@ -181,3 +188,11 @@ Exploring AI technologies and integrating intelligent features into applications
 **FUSHITOWA** · *Build with purpose. Improve with every commit.*
 
 </div>
+
+
+<img src="./assets/isekai-frame-rail.svg" alt="" width="100%"/>
+
+</td>
+<td width="18" valign="top"><img src="./assets/isekai-frame-edge.svg" alt="" width="18" height="100%"/></td>
+</tr>
+</table>
