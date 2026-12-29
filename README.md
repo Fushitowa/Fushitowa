@@ -38,16 +38,36 @@
 
 ## The Adventurer
 
-Greetings, I'm **Kent**, also known as **Fushi** — a student developer currently studying at **ACLC College of Bukidnon**.
+<div align="center">
 
-I build practical digital experiences, from responsive web applications and full-stack business systems to desktop software and AI-powered tools. I enjoy taking an idea, understanding the problem behind it, and turning it into a working application.
+**KENT “FUSHI”**  
+<sub>STUDENT DEVELOPER · WEB & SOFTWARE DEVELOPMENT</sub>
 
-My development journey is driven by curiosity, hands-on experimentation, and continuous learning. I am especially interested in software engineering, system design, modern web technologies, and building applications that solve real-world problems.
+*Turning ideas into useful digital experiences.*
 
-- **Current focus:** Web development and full-stack software engineering
-- **Building:** Business systems, management platforms, desktop tools, and AI applications
-- **Deployment workflow:** GitHub and Vercel
-- **Learning mindset:** Build, test, improve, repeat
+</div>
+
+<table>
+<tr>
+<td width="62%" valign="top">
+
+I'm **Kent**, also known as **Fushi** — a student at **ACLC College of Bukidnon** with a passion for building practical software.
+
+I create responsive web applications, business systems, desktop tools, and AI-powered projects. I enjoy solving problems through code and continuously improving with every build.
+
+</td>
+<td width="38%" valign="top">
+
+**PROFILE**
+
+- **Focus** — Full-stack development
+- **Interests** — Software engineering & system design
+- **Tools** — GitHub · Vercel
+- **Mindset** — Learn · Build · Improve
+
+</td>
+</tr>
+</table>
 
 ---
 
