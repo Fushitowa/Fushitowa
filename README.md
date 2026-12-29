@@ -15,7 +15,6 @@
 <img src="./assets/arcane-divider.svg" alt="" width="100%"/>
 
 </div>
----
 
 ## ![About](https://img.shields.io/badge/◈-ABOUT-172B45?style=flat-square&labelColor=26384D)
 
