@@ -33,11 +33,13 @@ My development journey is driven by curiosity, hands-on experimentation, and con
 
 <div align="center">
 
-## ✧ SPECIALIZATION PATHS ✧
+<div align="center">
 
-<sub>╔═══════════════════════  THE ADVENTURER'S GUILD  ═══════════════════════╗</sub>
+## ✦ MY SPECIALIZATIONS ✦
 
-*Choose a path. Master the craft. Create something legendary.*
+<sub>━━━━━━━━━━━━━━━━━━━  THE ADVENTURER'S GUILD  ━━━━━━━━━━━━━━━━━━━</sub>
+
+*Four disciplines. One journey. Countless worlds to build.*
 
 </div>
 
@@ -45,48 +47,64 @@ My development journey is driven by curiosity, hands-on experimentation, and con
 <tr>
 <td width="50%" valign="top" align="center">
 
-<img src="https://img.shields.io/badge/✧-WEB-1479D1?style=for-the-badge&logo=html5&logoColor=white" alt="Web development icon" />
+<img src="https://img.shields.io/badge/01- WEB%20DEVELOPMENT-1479D1?style=for-the-badge&logo=html5&logoColor=white" alt="Web development" />
 
 ### Web Development
 
-Crafting responsive websites, modern frontend experiences, interactive interfaces, API integrations, and full-stack web applications.
+Designing and developing responsive websites, modern user interfaces, full-stack applications, and seamless API integrations.
 
-<sub>PATH CLASS: DIGITAL ARCHITECT</sub>
+<sub>**GUILD RANK**</sub>
+
+**Digital Architect**
+
+<sub>FRONTEND · BACKEND · RESPONSIVE DESIGN</sub>
 
 </td>
 <td width="50%" valign="top" align="center">
 
-<img src="https://img.shields.io/badge/✧-APP-245B9E?style=for-the-badge&logo=windows&logoColor=white" alt="Application development icon" />
+<img src="https://img.shields.io/badge/02- APP%20DEVELOPMENT-245B9E?style=for-the-badge&logo=windows&logoColor=white" alt="App development" />
 
 ### App Development
 
-Building practical software for desktop and other platforms, with application logic, database integration, useful workflows, and maintainable architecture.
+Creating useful desktop and cross-platform applications with reliable logic, database integration, and efficient workflows.
 
-<sub>PATH CLASS: SYSTEM FORGER</sub>
+<sub>**GUILD RANK**</sub>
+
+**System Forger**
+
+<sub>DESKTOP APPS · SOFTWARE SYSTEMS · DATABASES</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
 
-<img src="https://img.shields.io/badge/✧-AI-7047B8?style=for-the-badge&logo=openai&logoColor=white" alt="AI engineering icon" />
+<img src="https://img.shields.io/badge/03- AI%20ENGINEERING-7651B5?style=for-the-badge&logo=openai&logoColor=white" alt="AI engineering" />
 
 ### AI Engineering
 
-Integrating AI models into applications, developing intelligent assistants, and creating useful automation and conversational experiences.
+Building AI-powered features, intelligent assistants, conversational experiences, and automation that make applications more capable.
 
-<sub>PATH CLASS: ARCANE ENGINEER</sub>
+<sub>**GUILD RANK**</sub>
+
+**Arcane Engineer**
+
+<sub>AI INTEGRATION · ASSISTANTS · AUTOMATION</sub>
 
 </td>
 <td width="50%" valign="top" align="center">
 
-<img src="https://img.shields.io/badge/✧-GAME-168A69?style=for-the-badge&logo=unity&logoColor=white" alt="Game development icon" />
+<img src="https://img.shields.io/badge/04- GAME%20DEVELOPMENT-168A69?style=for-the-badge&logo=unity&logoColor=white" alt="Game development" />
 
 ### Game Development
 
-Exploring interactive worlds, gameplay systems, mechanics, player experiences, and the technical foundations of games.
+Exploring interactive worlds, gameplay mechanics, player experiences, and the systems that bring digital adventures to life.
 
-<sub>PATH CLASS: WORLD BUILDER</sub>
+<sub>**GUILD RANK**</sub>
+
+**World Builder**
+
+<sub>GAMEPLAY · INTERACTION · WORLD DESIGN</sub>
 
 </td>
 </tr>
@@ -94,7 +112,9 @@ Exploring interactive worlds, gameplay systems, mechanics, player experiences, a
 
 <div align="center">
 
-<sub>╚═══════════════════════  YOUR NEXT QUEST AWAITS  ═══════════════════════╝</sub>
+<sub>━━━━━━━━━━━━━━━━━━━  ✦ QUESTS IN PROGRESS ✦  ━━━━━━━━━━━━━━━━━━━</sub>
+
+*Learning every day. Leveling up with every project.*
 
 </div>
 
