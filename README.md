@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:071426,45:102B55,100:0877D1&text=FUSHITOWA&fontColor=EAF6FF&fontSize=66&fontAlignY=38&desc=WEB%20%26%20SOFTWARE%20DEVELOPER&descAlignY=59&descSize=17&animation=fadeIn" width="100%" alt="Fushitowa — Web and Software Developer" />
+# FUSHITOWA
+
+**WEB & SOFTWARE DEVELOPER**
 
 ### Kent “Fushi”
 **Student Developer · ACLC College of Bukidnon**
@@ -10,7 +12,7 @@ Building practical web applications, business systems, and AI-powered tools.
 <p>
 <a href="https://github.com/Fushitowa"><img src="https://img.shields.io/badge/GitHub-Fushitowa-111827?style=for-the-badge&logo=github" alt="GitHub"/></a>
 <a href="https://vercel.com/"><img src="https://img.shields.io/badge/Deployment-Vercel-111827?style=for-the-badge&logo=vercel" alt="Vercel"/></a>
-<img src="https://komarev.com/ghpvc/?username=Fushitowa&style=for-the-badge&color=1479D1&label=PROFILE+VIEWS" alt="Profile views"/>
+
 </p>
 
 [About](#about) · [Skills](#technical-skills) · [Projects](#featured-projects) · [Achievements](#achievements--highlights) · [Stats](#github-stats) · [Contact](#lets-connect)
@@ -187,10 +189,10 @@ Clinic workspaces, account management, and patient appointments.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Fushitowa&show_icons=true&hide_border=true&bg_color=071426&title_color=55B7FF&text_color=DCEBFA&icon_color=55B7FF&rank_icon=github" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fushitowa&layout=compact&hide_border=true&bg_color=071426&title_color=55B7FF&text_color=DCEBFA" alt="Top languages"/>
+<a href="https://github.com/Fushitowa?tab=repositories">Explore my repositories</a>
 
-<img src="https://streak-stats.demolab.com?user=Fushitowa&hide_border=true&background=071426&ring=55B7FF&fire=55B7FF&currStreakLabel=55B7FF&sideLabels=DCEBFA&dates=9CB5CC&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Contribution streak"/>
+
+
 
 </div>
 
@@ -207,7 +209,7 @@ Interested in working together, discussing a project, or sharing ideas? Feel fre
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:0877D1,55:102B55,100:071426" width="100%" alt=""/>
+
 
 **FUSHITOWA** · *Build with purpose. Improve with every commit.*
 
