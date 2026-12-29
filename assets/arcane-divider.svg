@@ -42,7 +42,7 @@
   .seal-reverse{transform-origin:600px 60px;animation:turn-back 19s linear infinite}
   .core{transform-origin:600px 60px;animation:core-pulse 2.8s ease-in-out infinite}
   .flow{stroke-dasharray:8 14;animation:channel 5s linear infinite}
-  .element{transform-box:fill-box;transform-origin:center;animation:element-pulse 2.6s ease-in-out infinite}
+  .element{animation:element-pulse 2.6s ease-in-out infinite}
   .spark{animation:twinkle 2.1s ease-in-out infinite}
   .fire{animation-delay:.15s}
   .water{animation-delay:.75s}
@@ -52,7 +52,7 @@
   @keyframes turn-back{to{transform:rotate(-360deg)}}
   @keyframes core-pulse{0%,100%{opacity:.55;transform:scale(.88)}50%{opacity:1;transform:scale(1.12)}}
   @keyframes channel{to{stroke-dashoffset:-110}}
-  @keyframes element-pulse{0%,100%{opacity:.58;transform:scale(.92)}50%{opacity:1;transform:scale(1.1)}}
+  @keyframes element-pulse{0%,100%{opacity:.58}50%{opacity:1}}
   @keyframes twinkle{0%,100%{opacity:.18}50%{opacity:1}}
   @media(prefers-reduced-motion:reduce){.seal,.seal-reverse,.core,.flow,.element,.spark{animation:none}}
 </style>
