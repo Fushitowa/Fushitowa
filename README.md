@@ -27,13 +27,35 @@ I am an aspiring Software Developer and currently a student with a strong passio
 
 <div align="center"><sub>DEVELOPMENT FOCUS</sub></div>
 
-| Web & App Development | Game Development |
-|:--|:--|
-| Building modern, responsive applications and practical digital tools. | Creating interactive experiences through game design and development. |
+<table>
+<tr>
+<td width="33%" valign="top">
 
-| AI Engineering | &nbsp; |
-|:--|:--|
-| Exploring AI technologies and integrating intelligent features into applications. | <div align="center"><img src="./assets/focus-rune.svg" alt="Animated arcane rune design" width="180"/></div> |
+### Web & App Development
+
+Building modern, responsive applications and practical digital tools.
+
+</td>
+<td width="33%" valign="top">
+
+### Game Development
+
+Creating interactive experiences through game design and development.
+
+</td>
+<td width="34%" valign="top">
+
+### AI Engineering
+
+Exploring AI technologies and integrating intelligent features into applications.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<img src="./assets/focus-rune.svg" alt="Animated arcane rune design" width="120"/>
+</div>
 
 ## ![Technical Skills](https://img.shields.io/badge/⌬-SKILLS-172B45?style=flat-square&labelColor=26384D) Technical Skills
 
