@@ -1,16 +1,36 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:071426,45:102B55,100:0877D1&text=FUSHITOWA&fontColor=EAF6FF&fontSize=62&fontAlignY=38&desc=THE%20CHRONICLES%20OF%20A%20DEVELOPER&descAlignY=58&descSize=15&animation=fadeIn" width="100%" alt="Fushitowa — The Chronicles of a Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:071426,48:102B55,100:0877D1&text=FUSHITOWA&fontColor=EAF6FF&fontSize=64&fontAlignY=39&desc=THE%20CHRONICLES%20OF%20A%20DEVELOPER&descAlignY=60&descSize=15&animation=fadeIn" width="100%" alt="Fushitowa — The Chronicles of a Developer" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Fushitowa-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa)
-[![Vercel](https://img.shields.io/badge/Deployments-Vercel-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
-[![Profile](https://komarev.com/ghpvc/?username=Fushitowa&style=for-the-badge&color=1479D1&label=PROFILE+VIEWS)](https://github.com/Fushitowa)
+<p>
+  <strong>WEB DEVELOPER</strong>
+  &nbsp;·&nbsp;
+  <strong>SOFTWARE DEVELOPER</strong>
+  &nbsp;·&nbsp;
+  <strong>STUDENT DEVELOPER</strong>
+</p>
 
-### WEB DEVELOPER · SOFTWARE DEVELOPER · STUDENT
+<p>
+  <a href="https://github.com/Fushitowa"><img src="https://img.shields.io/badge/GitHub-Fushitowa-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub — Fushitowa" /></a>
+  <a href="https://vercel.com/"><img src="https://img.shields.io/badge/Deployments-Vercel-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel deployments" /></a>
+  <a href="https://github.com/Fushitowa"><img src="https://komarev.com/ghpvc/?username=Fushitowa&style=for-the-badge&color=1479D1&label=PROFILE+VIEWS" alt="Profile views" /></a>
+</p>
 
-*“Every great system begins as an idea. Every great developer begins as a learner.”*
+<p><em>“Every great system begins as an idea. Every great developer begins as a learner.”</em></p>
 
-[About](#-the-adventurer) · [Specializations](#-specialization-paths) · [Arsenal](#-technical-arsenal) · [Projects](#-featured-quests) · [Milestones](#-chronicle-of-progress) · [Contact](#-make-contact)
+<p>
+  <a href="#-the-adventurer">About</a>
+  &nbsp;·&nbsp;
+  <a href="#-specialization-paths">Specializations</a>
+  &nbsp;·&nbsp;
+  <a href="#-technical-arsenal">Technical Arsenal</a>
+  &nbsp;·&nbsp;
+  <a href="#-featured-quests">Projects</a>
+  &nbsp;·&nbsp;
+  <a href="#-chronicle-of-progress">Milestones</a>
+  &nbsp;·&nbsp;
+  <a href="#-make-contact">Contact</a>
+</p>
 
 </div>
 
