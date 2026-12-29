@@ -236,38 +236,30 @@ Exploring interactive worlds, gameplay mechanics, player experiences, and the sy
 
 ## Featured Quests
 
-*Selected projects from my development journey. Each repository contains its own implementation details and setup instructions.*
-
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### [Amaya POS](https://github.com/Fushitowa/amaya)
+**Point-of-Sale & Inventory System**
 
-**Full-stack Point-of-Sale & Business Management**
+Cafe management with sales, inventory, costing, and reports.
 
-A cafe and beverage operations platform with staff and customer interfaces. Its feature set includes sales processing, inventory tracking, recipe-based ingredient costing, stock deduction controls, reporting, and financial workflows.
+<sub>React · Express · MariaDB · Python</sub>
 
-**Verified technologies**
-
-React 19 · React Router 7 · Vite · Express 5 · MariaDB/MySQL · Python Tkinter
-
-[View repository](https://github.com/Fushitowa/amaya)
+[Repository](https://github.com/Fushitowa/amaya)
 
 </td>
 <td width="50%" valign="top">
 
 ### [Arisa AI](https://github.com/Fushitowa/Arisa)
+**AI Desktop Assistant**
 
-**AI-powered Windows Desktop Assistant**
+Voice and text assistant with memory, tasks, and desktop tools.
 
-A personal desktop assistant supporting voice and text conversations, memory, tasks, document workflows, and approved desktop actions. The project also explores screen capture and AI-powered screen analysis.
+<sub>Node.js · Python · Groq API</sub>
 
-**Verified technologies**
-
-Node.js · Python · Electron-based desktop workflow · Groq API integration
-
-[View repository](https://github.com/Fushitowa/Arisa)
+[Repository](https://github.com/Fushitowa/Arisa)
 
 </td>
 </tr>
@@ -275,31 +267,25 @@ Node.js · Python · Electron-based desktop workflow · Groq API integration
 <td width="50%" valign="top">
 
 ### [Foreverly](https://github.com/Fushitowa/Foreverly)
+**Wedding Planning & Booking**
 
-**Wedding Planning & Booking Workspace**
+Separate admin and customer portals for wedding planning and bookings.
 
-A wedding planning application with separate administrator and customer experiences. The admin workspace manages planning operations while the public portal handles appointment requests.
+<sub>React · Vite · Supabase · PostgreSQL</sub>
 
-**Verified technologies**
-
-React · Vite · Supabase · PostgreSQL
-
-[View repository](https://github.com/Fushitowa/Foreverly)
+[Repository](https://github.com/Fushitowa/Foreverly)
 
 </td>
 <td width="50%" valign="top">
 
 ### [MediTrack 2.0](https://github.com/Fushitowa/Meditrack_2.0)
+**Clinic Management Platform**
 
-**Healthcare & Clinic Management Platform**
+Clinic workspaces, account management, and patient appointments.
 
-A clinic management project with administrator and doctor workspaces, account management, role-based access, and a separate public patient appointment portal. Some clinical sections remain under development.
+<sub>React · TypeScript · Supabase · PostgreSQL</sub>
 
-**Verified technologies**
-
-React 19 · TypeScript · Vite · Supabase Auth · PostgreSQL · Edge Functions
-
-[View repository](https://github.com/Fushitowa/Meditrack_2.0)
+[Repository](https://github.com/Fushitowa/Meditrack_2.0)
 
 </td>
 </tr>
