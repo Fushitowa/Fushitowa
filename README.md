@@ -52,10 +52,6 @@ Exploring AI technologies and integrating intelligent features into applications
 </tr>
 </table>
 
-<div align="center">
-<img src="./assets/focus-rune.svg" alt="Animated arcane rune design" width="120"/>
-</div>
-
 ## ![Technical Skills](https://img.shields.io/badge/⌬-SKILLS-172B45?style=flat-square&labelColor=26384D)
 
 <div align="center"><sub>TECH STACK  /  DEVELOPMENT TOOLS</sub></div>
