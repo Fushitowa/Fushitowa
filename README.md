@@ -1,26 +1,63 @@
 <div align="center">
 
-<sub>THE DEVELOPER PROFILE  /  DIGITAL CREATION</sub>
+<img src="https://img.shields.io/badge/FUSHITOWA-071426?style=for-the-badge&labelColor=0B1B31&color=173B63" alt="Fushitowa"/>
 
-# FUSHITOWA
+<sub><b>THE ADVENTURER'S CODEX</b> &nbsp; / &nbsp; DEVELOPER PROFILE &nbsp; / &nbsp; DIGITAL CREATION</sub>
 
-**WEB & SOFTWARE DEVELOPER**
+<br/>
 
-### Kent “Fushi”
-**Student Developer · ACLC College of Bukidnon**
+# F U S H I T O W A
 
-Building practical web applications, business systems, and AI-powered tools.
+### WEB & SOFTWARE DEVELOPER
+
+<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
+
+<table align="center" border="0">
+<tr>
+<td align="center">
+<sub>IDENTITY</sub><br/>
+<b>Kent “Fushi”</b>
+</td>
+<td align="center">
+<sub>RANK</sub><br/>
+<b>STUDENT DEVELOPER</b>
+</td>
+<td align="center">
+<sub>GUILD</sub><br/>
+<b>ACLC COLLEGE OF BUKIDNON</b>
+</td>
+</tr>
+</table>
 
 <p>
-<a href="https://github.com/Fushitowa"><img src="https://img.shields.io/badge/GitHub-Fushitowa-202B3A?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<a href="https://vercel.com/"><img src="https://img.shields.io/badge/Deployment-Vercel-202B3A?style=for-the-badge&logo=vercel" alt="Vercel"/></a>
-
+Building practical web applications, business systems, and AI-powered tools.
 </p>
 
-[About](#-about) · [Skills](#-technical-skills) · [Projects](#-featured-projects) · [Achievements](#-achievements--highlights) · [Stats](#-github-stats) · [Contact](#-lets-connect)
+<sub>✦ &nbsp; WEB ENGINEERING &nbsp; · &nbsp; SOFTWARE CRAFT &nbsp; · &nbsp; AI DEVELOPMENT &nbsp; ✦</sub>
+
+<br/><br/>
+
+<a href="https://github.com/Fushitowa"><img src="https://img.shields.io/badge/GITHUB-EXPLORE_PROFILE-142A45?style=for-the-badge&logo=github&logoColor=C9D7E8" alt="GitHub profile"/></a>
+<a href="https://vercel.com/"><img src="https://img.shields.io/badge/DEPLOYMENT-VERCEL-142A45?style=for-the-badge&logo=vercel&logoColor=C9D7E8" alt="Vercel"/></a>
+
+<br/><br/>
+
+<sub>◈ &nbsp; NAVIGATE THE CODEX &nbsp; ◈</sub>
+
+<p>
+<a href="#-about">ABOUT</a> &nbsp; ◆ &nbsp;
+<a href="#-technical-skills">SKILLS</a> &nbsp; ◆ &nbsp;
+<a href="#-featured-projects">PROJECTS</a> &nbsp; ◆ &nbsp;
+<a href="#-achievements--highlights">ACHIEVEMENTS</a> &nbsp; ◆ &nbsp;
+<a href="#-github-stats">STATS</a> &nbsp; ◆ &nbsp;
+<a href="#-lets-connect">CONTACT</a>
+</p>
+
+<sub>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</sub>
 
 </div>
 
+---
 ---
 
 ## ![About](https://img.shields.io/badge/◈-ABOUT-172B45?style=flat-square&labelColor=26384D) About
