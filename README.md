@@ -1,80 +1,68 @@
-
 <div align="center">
 
-# ╔══════════════════════════════════════╗
-# F U S H I T O W A
-# ╚══════════════════════════════════════╝
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:071426,45:102B55,100:0877D1&text=FUSHITOWA&fontColor=EAF6FF&fontSize=62&fontAlignY=38&desc=THE%20CHRONICLES%20OF%20A%20DEVELOPER&descAlignY=58&descSize=15&animation=fadeIn" width="100%" alt="Fushitowa — The Chronicles of a Developer" />
 
-### WEB DEVELOPER | SOFTWARE DEVELOPER | IT STUDENT
+[![GitHub](https://img.shields.io/badge/GitHub-Fushitowa-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa)
+[![Vercel](https://img.shields.io/badge/Deployments-Vercel-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
+[![Profile](https://komarev.com/ghpvc/?username=Fushitowa&style=for-the-badge&color=1479D1&label=PROFILE+VIEWS)](https://github.com/Fushitowa)
 
-*Building Ideas Into Digital Experiences*
+### WEB DEVELOPER · SOFTWARE DEVELOPER · STUDENT
 
-`WEB DEVELOPMENT` ◆ `SOFTWARE ENGINEERING` ◆ `AI ENGINEERING` ◆ `GAME DEVELOPMENT`
+*“Every great system begins as an idea. Every great developer begins as a learner.”*
 
-[GitHub Profile](https://github.com/Fushitowa) ◆ [Repositories](https://github.com/Fushitowa?tab=repositories)
-
-**━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━**
-
-*「 Explore. Experiment. Create. 」*
+[About](#-the-adventurer) · [Specializations](#-specialization-paths) · [Arsenal](#-technical-arsenal) · [Projects](#-featured-quests) · [Milestones](#-chronicle-of-progress) · [Contact](#-make-contact)
 
 </div>
 
 ---
 
-<div align="center">
+## The Adventurer
 
-## ━━ 〔 ABOUT ME 〕 ━━
+Greetings, I'm **Kent**, also known as **Fushi** — a student developer currently studying at **ACLC College of Bukidnon**.
 
-*The Adventurer Behind the Code*
+I build practical digital experiences, from responsive web applications and full-stack business systems to desktop software and AI-powered tools. I enjoy taking an idea, understanding the problem behind it, and turning it into a working application.
 
-</div>
+My development journey is driven by curiosity, hands-on experimentation, and continuous learning. I am especially interested in software engineering, system design, modern web technologies, and building applications that solve real-world problems.
 
-I'm **Kent**, also known as **Fushi** in the development community — a passionate Web and Software Developer, currently pursuing my studies at **ACLC College of Bukidnon**.
-
-I'm dedicated to building innovative, scalable, and user-focused digital solutions while continuously developing my skills in software engineering and modern technologies.
-
-I specialize in developing modern web applications, full-stack systems, business management platforms, and AI-powered applications. I combine technical problem-solving, creative thinking, and modern UI/UX principles to transform ideas into practical software solutions.
-
-As a student developer, I believe that learning goes beyond the classroom. I continuously challenge myself through hands-on projects, experimenting with new technologies, and building applications that address real-world needs.
+- **Current focus:** Web development and full-stack software engineering
+- **Building:** Business systems, management platforms, desktop tools, and AI applications
+- **Deployment workflow:** GitHub and Vercel
+- **Learning mindset:** Build, test, improve, repeat
 
 ---
 
-<div align="center">
-
-## ━━ 〔 DEVELOPMENT EXPERTISE 〕 ━━
-
-*Choose Your Path of Specialization*
-
-</div>
+## Specialization Paths
 
 <table>
 <tr>
-<td align="center" width="25%" valign="top">
+<td width="50%" valign="top">
 
 ### Web Development
 
-Responsive websites, frontend interfaces, and full-stack applications.
+Responsive interfaces, modern frontend applications, routing, API integration, and full-stack web systems.
 
 </td>
-<td align="center" width="25%" valign="top">
+<td width="50%" valign="top">
 
 ### Software Development
 
-Application logic, database-driven systems, and software solutions.
+Application architecture, business logic, desktop utilities, database-driven systems, and maintainable code.
 
 </td>
-<td align="center" width="25%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### AI Engineering
+### AI Application Development
 
-AI integration and intelligent application features.
+Integrating AI capabilities into practical applications, conversational experiences, and intelligent workflows.
 
 </td>
-<td align="center" width="25%" valign="top">
+<td width="50%" valign="top">
 
-### Game Development
+### UI/UX & Product Development
 
-Exploring interactive software and game development.
+Designing clear user journeys, functional dashboards, responsive layouts, and consistent application experiences.
 
 </td>
 </tr>
@@ -82,105 +70,111 @@ Exploring interactive software and game development.
 
 ---
 
-<div align="center">
+## Technical Arsenal
 
-## ━━ 〔 TECH STACK & TOOLS 〕 ━━
+*Technologies and tools explored through coursework and hands-on projects.*
 
-*The Tools of My Craft*
+**Languages**
 
-</div>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111827)
 
-<div align="center">
+**Frameworks, Libraries & Runtime**
 
-**I. Programming Languages**
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-111827?style=flat-square&logo=express&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-`HTML` ◆ `CSS` ◆ `JavaScript` ◆ `TypeScript` ◆ `Python` ◆ `Java` ◆ `C`
+**Databases & Backend Services**
 
-**II. Frameworks & Runtime**
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=111827)
 
-`React` ◆ `Svelte` ◆ `Node.js` ◆ `Express`
+**Development & Deployment Tools**
 
-**III. Development Tools**
-
-`Git` ◆ `GitHub` ◆ `VS Code` ◆ `Vercel` ◆ `npm` ◆ `Figma`
-
-**IV. Operating Systems**
-
-`Windows` ◆ `Linux`
-
-</div>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ---
 
-<div align="center">
+## Featured Quests
 
-## ━━ 〔 FEATURED PROJECTS 〕 ━━
-
-*Records From My Development Journey*
-
-A selection of software and web applications developed through experimentation, problem-solving, and practical engineering.
-
-</div>
+*Selected projects from my development journey. Each repository contains its own implementation details and setup instructions.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01. Amaya POS
+### [Amaya POS](https://github.com/Fushitowa/amaya)
 
-A Point-of-Sale system designed to streamline sales transactions and improve business operations.
+**Full-stack Point-of-Sale & Business Management**
 
-**Classification:** Business Management System
+A cafe and beverage operations platform with staff and customer interfaces. Its feature set includes sales processing, inventory tracking, recipe-based ingredient costing, stock deduction controls, reporting, and financial workflows.
 
-**Repository:** [Explore Amaya POS](https://github.com/Fushitowa/amaya)
+**Verified technologies**
+
+React 19 · React Router 7 · Vite · Express 5 · MariaDB/MySQL · Python Tkinter
+
+[View repository](https://github.com/Fushitowa/amaya)
 
 </td>
 <td width="50%" valign="top">
 
-### 02. Arisa AI
+### [Arisa AI](https://github.com/Fushitowa/Arisa)
 
-An AI-powered virtual companion project exploring interactive personalities, expressions, and intelligent user experiences.
+**AI-powered Windows Desktop Assistant**
 
-**Classification:** Artificial Intelligence
+A personal desktop assistant supporting voice and text conversations, memory, tasks, document workflows, and approved desktop actions. The project also explores screen capture and AI-powered screen analysis.
 
-**Repository:** [Explore Arisa AI](https://github.com/Fushitowa/Arisa)
+**Verified technologies**
+
+Node.js · Python · Electron-based desktop workflow · Groq API integration
+
+[View repository](https://github.com/Fushitowa/Arisa)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 03. Foreverly
+### [Foreverly](https://github.com/Fushitowa/Foreverly)
 
-A wedding booking and management system featuring dedicated customer and administrator portals.
+**Wedding Planning & Booking Workspace**
 
-**Classification:** Web Application
+A wedding planning application with separate administrator and customer experiences. The admin workspace manages planning operations while the public portal handles appointment requests.
 
-**Repository:** [Explore Foreverly](https://github.com/Fushitowa/Foreverly)
+**Verified technologies**
+
+React · Vite · Supabase · PostgreSQL
+
+[View repository](https://github.com/Fushitowa/Foreverly)
 
 </td>
 <td width="50%" valign="top">
 
-### 04. MediTrack 2.0
+### [MediTrack 2.0](https://github.com/Fushitowa/Meditrack_2.0)
 
-A healthcare management platform for medical appointments, checkups, surgeries, and related medical services.
+**Healthcare & Clinic Management Platform**
 
-**Classification:** Healthcare Management System
+A clinic management project with administrator and doctor workspaces, account management, role-based access, and a separate public patient appointment portal. Some clinical sections remain under development.
 
-**Repository:** [Explore MediTrack](https://github.com/Fushitowa/Meditrack_2.0)
+**Verified technologies**
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+React 19 · TypeScript · Vite · Supabase Auth · PostgreSQL · Edge Functions
 
-### 05. WildBound
-
-An independent development project. Visit the repository to explore its implementation and features.
-
-**Classification:** Independent Development Project
-
-**Repository:** [Explore WildBound](https://github.com/Fushitowa/WildBound)
+[View repository](https://github.com/Fushitowa/Meditrack_2.0)
 
 </td>
 </tr>
@@ -188,7 +182,61 @@ An independent development project. Visit the repository to explore its implemen
 
 <div align="center">
 
-[**EXPLORE ALL PROJECTS**](https://github.com/Fushitowa?tab=repositories)
+[![Explore all repositories](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-1479D1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa?tab=repositories)
+
+</div>
+
+---
+
+## Chronicle of Progress
+
+### Completed milestones
+
+- Built **Amaya POS**, a full-stack point-of-sale and inventory management system with advanced costing and financial workflows.
+- Developed **Arisa AI**, a Windows desktop assistant with voice, text, memory, and screen-analysis capabilities.
+- Created **Foreverly**, a wedding planning workspace with separate admin and customer applications.
+- Built the foundation of **MediTrack 2.0**, including role-aware workspaces, doctor account management, Supabase integration, and a public appointment portal.
+- Gained practical experience with frontend development, backend APIs, relational databases, authentication, and version control.
+- Began using **Vercel** as part of my deployment workflow.
+
+### Current training objectives
+
+- Improve software architecture, code quality, and maintainability.
+- Strengthen backend engineering, database design, and application security.
+- Expand testing practices and production deployment experience.
+- Develop more advanced AI-powered applications.
+- Build a stronger portfolio through practical, documented projects.
+
+### Long-term objectives
+
+- Launch more production-ready applications.
+- Contribute to open-source software.
+- Collaborate with developers and technology teams.
+- Continue growing toward a professional software engineering career.
+
+---
+
+## GitHub Status
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Fushitowa&show_icons=true&hide_border=true&bg_color=071426&title_color=55B7FF&text_color=DCEBFA&icon_color=55B7FF&rank_icon=github" alt="Fushitowa GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fushitowa&layout=compact&hide_border=true&bg_color=071426&title_color=55B7FF&text_color=DCEBFA" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com?user=Fushitowa&hide_border=true&background=071426&ring=55B7FF&fire=55B7FF&currStreakLabel=55B7FF&sideLabels=DCEBFA&dates=9CB5CC&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+## Make Contact
+
+I'm open to connecting with fellow developers, learning from other builders, and exploring opportunities to collaborate on meaningful projects.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Visit_Profile-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa)
+[![Repositories](https://img.shields.io/badge/Portfolio-Explore_Projects-1479D1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa?tab=repositories)
 
 </div>
 
@@ -196,99 +244,10 @@ An independent development project. Visit the repository to explore its implemen
 
 <div align="center">
 
-## ━━ 〔 DEVELOPMENT MILESTONES 〕 ━━
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=140&color=0:0877D1,55:102B55,100:071426" width="100%" alt="" />
 
-*The Chronicle of Growth*
+**FUSHITOWA**
 
-</div>
-
-My journey as a developer is built on continuous learning, experimentation, and turning ideas into functional software. Every project represents a new challenge, a new skill, and another step toward becoming a better software engineer.
-
-### I. Project Milestones
-
-- [x] **MediTrack** – Developed a healthcare management platform for medical appointments, checkups, surgeries, and related medical services.
-- [x] **Foreverly** – Built a wedding booking and management system with dedicated customer and administrator portals.
-- [x] **Amaya POS** – Developed a Point-of-Sale system focused on streamlining sales transactions and business operations.
-- [x] **Arisa AI** – Explored AI-powered virtual companion development with interactive personalities and expressions.
-
-### II. Technical Growth
-
-- [x] Gained hands-on experience in web and software development.
-- [x] Explored frontend and backend application development.
-- [x] Developed practical database-driven applications.
-- [x] Worked on modern UI/UX design and responsive interfaces.
-- [x] Explored AI integration and intelligent application features.
-- [x] Gained experience with Git and GitHub for version control.
-- [x] Started deploying applications using Vercel.
-- [ ] Further improve software architecture and application scalability.
-- [ ] Expand expertise in cloud technologies and backend engineering.
-- [ ] Build more advanced AI-powered applications.
-
-### III. Future Milestones
-
-- [ ] Build and launch more production-ready applications.
-- [ ] Develop advanced full-stack software solutions.
-- [ ] Strengthen skills in system architecture and software engineering.
-- [ ] Explore more AI and automation technologies.
-- [ ] Contribute to open-source projects.
-- [ ] Collaborate with other developers and technology professionals.
-- [ ] Establish a strong professional portfolio.
-- [ ] Become a professional Software Engineer.
-
----
-
-<div align="center">
-
-## ━━ 〔 MY JOURNEY 〕 ━━
-
-*The Path of an Adventurer Is Never Finished*
-
-**Every project is a milestone. Every challenge is an opportunity to grow.**
-
-</div>
-
-I'm Kent, also known as Fushi. As a student at ACLC College of Bukidnon, I'm continuously learning, creating, and developing software that brings ideas to life.
-
-*The journey doesn't end with what I've built. It continues with what I have yet to create.*
-
----
-
-<div align="center">
-
-## ━━ 〔 GITHUB STATISTICS 〕 ━━
-
-*An Overview of My Development Journey*
-
-**GitHub Profile:** [Fushitowa](https://github.com/Fushitowa)
-
-**Repositories:** [Explore My Projects](https://github.com/Fushitowa?tab=repositories)
-
-</div>
-
----
-
-<div align="center">
-
-## ━━ 〔 CONNECT WITH ME 〕 ━━
-
-*Every Great Journey Begins With a Connection*
-
-[GitHub Profile](https://github.com/Fushitowa)
-
-[Explore My Repositories](https://github.com/Fushitowa?tab=repositories)
-
----
-
-# ══════════════════════════════════════
-
-# F U S H I T O W A
-
-*Building the future, one project at a time.*
-
-**Explore. Experiment. Create.**
-
-<sub>THE JOURNEY CONTINUES...</sub>
-
-# ══════════════════════════════════════
+*The journey continues. The next quest is waiting.*
 
 </div>
