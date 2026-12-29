@@ -40,34 +40,11 @@
 
 <div align="center">
 
-**KENT “FUSHI”**  
-<sub>STUDENT DEVELOPER · WEB & SOFTWARE DEVELOPMENT</sub>
+**Kent “Fushi”** · Student Developer at **ACLC College of Bukidnon**
 
-*Turning ideas into useful digital experiences.*
+*Building web apps, software systems, and AI-powered tools.*
 
 </div>
-
-<table>
-<tr>
-<td width="62%" valign="top">
-
-I'm **Kent**, also known as **Fushi** — a student at **ACLC College of Bukidnon** with a passion for building practical software.
-
-I create responsive web applications, business systems, desktop tools, and AI-powered projects. I enjoy solving problems through code and continuously improving with every build.
-
-</td>
-<td width="38%" valign="top">
-
-**PROFILE**
-
-- **Focus** — Full-stack development
-- **Interests** — Software engineering & system design
-- **Tools** — GitHub · Vercel
-- **Mindset** — Learn · Build · Improve
-
-</td>
-</tr>
-</table>
 
 ---
 
