@@ -2,21 +2,20 @@
 
 <img src="./assets/fushitowa-header.svg" alt="Fushitowa — Web and Software Developer" width="100%"/>
 
-<sub><b>ABOUT THE DEVELOPER</b> &nbsp; · &nbsp; KENT “FUSHI”</sub>
+<sub><b>KENT “FUSHI”</b> &nbsp; · &nbsp; STUDENT DEVELOPER · ACLC COLLEGE OF BUKIDNON</sub>
 
-<p>
-I'm Kent, also known as Fushi, a student developer at ACLC College of Bukidnon. I enjoy building practical web applications, software systems, and AI-powered tools, turning ideas into useful digital experiences while continuously growing as a developer.
-</p>
+<p><sub>WEB APPLICATIONS &nbsp; ◆ &nbsp; SOFTWARE SYSTEMS &nbsp; ◆ &nbsp; AI-POWERED TOOLS</sub></p>
 
 <a href="https://github.com/Fushitowa"><img src="https://img.shields.io/badge/GITHUB-VIEW_PROFILE-142A45?style=for-the-badge&logo=github&logoColor=D5E4F2" alt="GitHub profile"/></a>
 <a href="https://vercel.com/"><img src="https://img.shields.io/badge/DEPLOYMENT-VERCEL-142A45?style=for-the-badge&logo=vercel&logoColor=D5E4F2" alt="Vercel"/></a>
 
-<br/><br/>
+<br/>
+
+<img src="./assets/arcane-divider.svg" alt="" width="100%"/>
 
 <sub>◈ &nbsp; <a href="#-about">ABOUT</a> &nbsp; · &nbsp; <a href="#-technical-skills">SKILLS</a> &nbsp; · &nbsp; <a href="#-featured-projects">PROJECTS</a> &nbsp; · &nbsp; <a href="#-achievements--highlights">ACHIEVEMENTS</a> &nbsp; · &nbsp; <a href="#-github-stats">STATS</a> &nbsp; · &nbsp; <a href="#-lets-connect">CONTACT</a> &nbsp; ◈</sub>
 
 </div>
-
 ---
 
 ## ![About](https://img.shields.io/badge/◈-ABOUT-172B45?style=flat-square&labelColor=26384D) About
