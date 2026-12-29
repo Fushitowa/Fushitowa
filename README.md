@@ -189,10 +189,10 @@ Clinic workspaces, account management, and patient appointments.
 
 <div align="center">
 
-<a href="https://github.com/Fushitowa?tab=repositories">Explore my repositories</a>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Fushitowa&show_icons=true&hide_border=true&bg_color=071426&title_color=55B7FF&text_color=DCEBFA&icon_color=55B7FF&rank_icon=github" alt="Fushitowa GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fushitowa&layout=compact&hide_border=true&bg_color=071426&title_color=55B7FF&text_color=DCEBFA" alt="Fushitowa most used languages" />
 
-
-
+<img src="https://streak-stats.demolab.com?user=Fushitowa&hide_border=true&background=071426&ring=55B7FF&fire=55B7FF&currStreakLabel=55B7FF&sideLabels=DCEBFA&dates=9CB5CC&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Fushitowa GitHub contribution streak" />
 
 </div>
 
