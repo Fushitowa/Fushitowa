@@ -1,13 +1,9 @@
 
 <div align="center">
 
-# ╔══════════════════════════════════════╗
-# F U S H I T O W A
-# ╚══════════════════════════════════════╝
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:101B50,55:32145C,80:173A87,100:050816&height=220&section=header&text=FUSHITOWA&fontSize=64&fontColor=EAF6FF&animation=twinkling&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20SOFTWARE%20DEVELOPER%20%7C%20IT%20STUDENT&descSize=14&descAlignY=60" width="100%" alt="Animated dark fantasy Fushitowa banner"/>
 
-### WEB DEVELOPER | SOFTWARE DEVELOPER | IT STUDENT
-
-*Building Ideas Into Digital Experiences*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=850&color=53BFFF&center=true&vCenter=true&width=700&lines=Building+Ideas+Into+Digital+Experiences;Web+Development+%7C+Software+Engineering;AI+Engineering+%7C+Game+Development;Explore.+Experiment.+Create." alt="Animated developer introduction"/>
 
 `WEB DEVELOPMENT` ◆ `SOFTWARE ENGINEERING` ◆ `AI ENGINEERING` ◆ `GAME DEVELOPMENT`
 
@@ -263,9 +259,11 @@ I'm Kent, also known as Fushi. As a student at ACLC College of Bukidnon, I'm con
 
 <div align="center">
 
-**GitHub Profile:** [Fushitowa](https://github.com/Fushitowa)
+<img src="https://github-readme-stats.vercel.app/api?username=Fushitowa&show_icons=true&theme=tokyonight&bg_color=090B1A&title_color=C8A2FF&icon_color=00B4D8&text_color=EAF6FF&border_color=24134A" height="165" alt="GitHub profile statistics"/>
 
-**Repositories:** [Explore My Projects](https://github.com/Fushitowa?tab=repositories)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fushitowa&layout=compact&theme=tokyonight&bg_color=090B1A&title_color=C8A2FF&text_color=EAF6FF&border_color=24134A" height="165" alt="Most used programming languages"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Fushitowa&theme=tokyonight&background=090B1A&ring=00B4D8&fire=C8A2FF&currStreakLabel=EAF6FF&sideLabels=EAF6FF&dates=8A94A6&border=24134A" width="95%" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -283,7 +281,7 @@ I'm Kent, also known as Fushi. As a student at ACLC College of Bukidnon, I'm con
 
 ---
 
-# ══════════════════════════════════════
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:32145C,70:173A87,100:050816&height=150&section=footer&animation=twinkling" width="100%" alt="Animated fantasy footer"/>
 
 # F U S H I T O W A
 
@@ -292,7 +290,5 @@ I'm Kent, also known as Fushi. As a student at ACLC College of Bukidnon, I'm con
 **Explore. Experiment. Create.**
 
 <sub>THE JOURNEY CONTINUES...</sub>
-
-# ══════════════════════════════════════
 
 </div>
