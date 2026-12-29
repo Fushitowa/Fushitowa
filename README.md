@@ -6,14 +6,12 @@
 
 <p><sub>WEB APPLICATIONS &nbsp; ◆ &nbsp; SOFTWARE SYSTEMS &nbsp; ◆ &nbsp; AI-POWERED TOOLS</sub></p>
 
-<a href="https://github.com/Fushitowa"><img src="https://img.shields.io/badge/GITHUB-VIEW_PROFILE-142A45?style=for-the-badge&logo=github&logoColor=D5E4F2" alt="GitHub profile"/></a>
-<a href="https://vercel.com/"><img src="https://img.shields.io/badge/DEPLOYMENT-VERCEL-142A45?style=for-the-badge&logo=vercel&logoColor=D5E4F2" alt="Vercel"/></a>
-
-<br/>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Fushitowa&style=for-the-badge&color=173B63&label=PROFILE+VIEWS" alt="Profile views"/>
+  <a href="https://github.com/Fushitowa?tab=followers"><img src="https://img.shields.io/github/followers/Fushitowa?style=for-the-badge&color=173B63&label=FOLLOWERS&logo=github" alt="GitHub followers"/></a>
+</p>
 
 <img src="./assets/arcane-divider.svg" alt="" width="100%"/>
-
-<sub>◈ &nbsp; <a href="#-about">ABOUT</a> &nbsp; · &nbsp; <a href="#-technical-skills">SKILLS</a> &nbsp; · &nbsp; <a href="#-featured-projects">PROJECTS</a> &nbsp; · &nbsp; <a href="#-achievements--highlights">ACHIEVEMENTS</a> &nbsp; · &nbsp; <a href="#-github-stats">STATS</a> &nbsp; · &nbsp; <a href="#-lets-connect">CONTACT</a> &nbsp; ◈</sub>
 
 </div>
 ---
