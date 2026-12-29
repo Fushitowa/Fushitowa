@@ -31,42 +31,72 @@ My development journey is driven by curiosity, hands-on experimentation, and con
 
 ---
 
-## Specialization Paths
+<div align="center">
+
+## ✧ SPECIALIZATION PATHS ✧
+
+<sub>╔═══════════════════════  THE ADVENTURER'S GUILD  ═══════════════════════╗</sub>
+
+*Choose a path. Master the craft. Create something legendary.*
+
+</div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
+
+<img src="https://img.shields.io/badge/✧-WEB-1479D1?style=for-the-badge&logo=html5&logoColor=white" alt="Web development icon" />
 
 ### Web Development
 
-Responsive interfaces, modern frontend applications, routing, API integration, and full-stack web systems.
+Crafting responsive websites, modern frontend experiences, interactive interfaces, API integrations, and full-stack web applications.
+
+<sub>PATH CLASS: DIGITAL ARCHITECT</sub>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### Software Development
+<img src="https://img.shields.io/badge/✧-APP-245B9E?style=for-the-badge&logo=windows&logoColor=white" alt="Application development icon" />
 
-Application architecture, business logic, desktop utilities, database-driven systems, and maintainable code.
+### App Development
+
+Building practical software for desktop and other platforms, with application logic, database integration, useful workflows, and maintainable architecture.
+
+<sub>PATH CLASS: SYSTEM FORGER</sub>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### AI Application Development
+<img src="https://img.shields.io/badge/✧-AI-7047B8?style=for-the-badge&logo=openai&logoColor=white" alt="AI engineering icon" />
 
-Integrating AI capabilities into practical applications, conversational experiences, and intelligent workflows.
+### AI Engineering
+
+Integrating AI models into applications, developing intelligent assistants, and creating useful automation and conversational experiences.
+
+<sub>PATH CLASS: ARCANE ENGINEER</sub>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="center">
 
-### UI/UX & Product Development
+<img src="https://img.shields.io/badge/✧-GAME-168A69?style=for-the-badge&logo=unity&logoColor=white" alt="Game development icon" />
 
-Designing clear user journeys, functional dashboards, responsive layouts, and consistent application experiences.
+### Game Development
+
+Exploring interactive worlds, gameplay systems, mechanics, player experiences, and the technical foundations of games.
+
+<sub>PATH CLASS: WORLD BUILDER</sub>
 
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+<sub>╚═══════════════════════  YOUR NEXT QUEST AWAITS  ═══════════════════════╝</sub>
+
+</div>
 
 ---
 
