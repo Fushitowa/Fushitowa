@@ -2,10 +2,10 @@
 
 <img src="./assets/fushitowa-header.svg" alt="Fushitowa — Web and Software Developer" width="100%"/>
 
-<sub><b>KENT “FUSHI”</b> &nbsp; · &nbsp; STUDENT DEVELOPER AT ACLC COLLEGE OF BUKIDNON</sub>
+<sub><b>ABOUT THE DEVELOPER</b> &nbsp; · &nbsp; KENT “FUSHI”</sub>
 
 <p>
-Building practical web applications, business systems, and AI-powered tools.
+I'm Kent, also known as Fushi, a student developer at ACLC College of Bukidnon. I enjoy building practical web applications, software systems, and AI-powered tools, turning ideas into useful digital experiences while continuously growing as a developer.
 </p>
 
 <a href="https://github.com/Fushitowa"><img src="https://img.shields.io/badge/GITHUB-VIEW_PROFILE-142A45?style=for-the-badge&logo=github&logoColor=D5E4F2" alt="GitHub profile"/></a>
@@ -23,7 +23,11 @@ Building practical web applications, business systems, and AI-powered tools.
 
 <div align="center"><sub>PROFILE OVERVIEW</sub></div>
 
-I'm **Kent “Fushi”**, a student developer focused on creating useful, user-friendly software. I enjoy turning ideas into working applications and continuously improving my skills through hands-on projects.
+I'm **Kent “Fushi”**, a student developer currently studying at **ACLC College of Bukidnon**. I'm passionate about web development and software engineering, with a particular interest in building practical applications that solve real problems.
+
+Through hands-on projects, I explore the full development process—from designing user interfaces and building backend functionality to integrating databases and deploying applications. My work includes business and management systems, multi-portal platforms, and AI-powered tools.
+
+I'm continuously learning, refining my skills, and taking on new challenges as I work toward becoming a well-rounded developer.
 
 ## ![What I Build](https://img.shields.io/badge/⌘-BUILD-172B45?style=flat-square&labelColor=26384D) What I Build
 
