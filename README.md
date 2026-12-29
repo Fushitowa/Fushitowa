@@ -1,6 +1,4 @@
-# 💙 Fushi | IT Student & Developer
-
-<!-- ================= HEADER ================= -->
+# Fushi | IT Student & Developer
 
 <div align="center">
 
@@ -10,7 +8,9 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Fushitowa&label=PROFILE+VIEWS&color=1E90FF&style=for-the-badge)
+<img src="https://komarev.com/ghpvc/?username=Fushitowa&label=PROFILE+VIEWS&color=1E90FF&style=for-the-badge" />
+
+<br/><br/>
 
 [![GitHub followers](https://img.shields.io/github/followers/Fushitowa?label=Followers&style=for-the-badge&color=0969DA&logo=github)](https://github.com/Fushitowa)
 
@@ -18,24 +18,24 @@
 
 ---
 
-## 👨‍💻 About Me
+## <img src="https://img.icons8.com/ios-glyphs/30/58A6FF/user-male-circle.png" width="22" align="center"/> About Me
 
 Hello! I'm **Fushi**, an IT student and aspiring developer who enjoys exploring technology and creating things with code.
 
-- 🎓 IT Student passionate about technology.
-- 💻 Interested in software and web development.
-- 🚀 Building projects and improving my programming skills.
-- 🤖 Exploring modern technologies and development tools.
-- 🎨 Anime enthusiast who loves creative digital designs.
-- 🌱 Always learning and experimenting with new ideas.
+- IT student passionate about technology.
+- Interested in software and web development.
+- Building projects and improving my programming skills.
+- Exploring modern technologies and development tools.
+- Anime enthusiast who loves creative digital designs.
+- Always learning and experimenting with new ideas.
 
 > "Every expert was once a beginner. Keep learning, keep coding!"
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## <img src="https://img.icons8.com/ios-glyphs/30/58A6FF/code.png" width="22" align="center"/> Tech Stack & Tools
 
-### 💻 Languages
+### Programming Languages
 
 <div align="center">
 
@@ -43,7 +43,7 @@ Hello! I'm **Fushi**, an IT student and aspiring developer who enjoys exploring 
 
 </div>
 
-### ⚙️ Tools & Platforms
+### Development Tools
 
 <div align="center">
 
@@ -51,11 +51,9 @@ Hello! I'm **Fushi**, an IT student and aspiring developer who enjoys exploring 
 
 </div>
 
-<!-- Remove technologies you don't use and add your own. -->
-
 ---
 
-## 📊 GitHub Statistics
+## <img src="https://img.icons8.com/ios-glyphs/30/58A6FF/combo-chart.png" width="22" align="center"/> GitHub Statistics
 
 <div align="center">
 
@@ -71,7 +69,7 @@ Hello! I'm **Fushi**, an IT student and aspiring developer who enjoys exploring 
 
 ---
 
-## 🏆 GitHub Achievements
+## <img src="https://img.icons8.com/ios-glyphs/30/58A6FF/trophy.png" width="22" align="center"/> GitHub Achievements
 
 <div align="center">
 
@@ -81,9 +79,7 @@ Hello! I'm **Fushi**, an IT student and aspiring developer who enjoys exploring 
 
 ---
 
-## 🚀 Featured Projects
-
-<!-- Replace these examples with your actual repositories. -->
+## <img src="https://img.icons8.com/ios-glyphs/30/58A6FF/rocket.png" width="22" align="center"/> Featured Projects
 
 <div align="center">
 
@@ -97,7 +93,7 @@ Hello! I'm **Fushi**, an IT student and aspiring developer who enjoys exploring 
 
 ---
 
-## 🌐 Connect With Me
+## <img src="https://img.icons8.com/ios-glyphs/30/58A6FF/link.png" width="22" align="center"/> Connect With Me
 
 <div align="center">
 
@@ -105,15 +101,13 @@ Hello! I'm **Fushi**, an IT student and aspiring developer who enjoys exploring 
 <img src="https://img.shields.io/badge/GitHub-Fushitowa-181717?style=for-the-badge&logo=github" />
 </a>
 
-<!-- Add your other social links here when ready. -->
-
 </div>
 
 ---
 
 <div align="center">
 
-### 💙 Thanks for visiting my profile!
+### Thanks for visiting my profile!
 
 **Keep learning. Keep building. Keep creating.**
 
