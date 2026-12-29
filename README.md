@@ -31,9 +31,9 @@ I am an aspiring Software Developer and currently a student with a strong passio
 |:--|:--|
 | Building modern, responsive applications and practical digital tools. | Creating interactive experiences through game design and development. |
 
-| AI Engineering | Animation |
+| AI Engineering | &nbsp; |
 |:--|:--|
-| Exploring AI technologies and integrating intelligent features into applications. | Bringing ideas and characters to life through animation. |
+| Exploring AI technologies and integrating intelligent features into applications. | <div align="center"><img src="./assets/focus-rune.svg" alt="Animated arcane rune design" width="180"/></div> |
 
 ## ![Technical Skills](https://img.shields.io/badge/⌬-SKILLS-172B45?style=flat-square&labelColor=26384D) Technical Skills
 
