@@ -122,7 +122,7 @@ Exploring interactive worlds, gameplay mechanics, player experiences, and the sy
 
 <div align="center">
 
-## ✦ THE GUILD CODEX · TECHNICAL ARSENAL ✦
+## ✦ MY TECHNICAL ARSENAL ✦
 
 *The knowledge, tools, and technologies gathered on the path of creation.*
 
