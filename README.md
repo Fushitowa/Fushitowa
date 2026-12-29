@@ -98,36 +98,26 @@ Exploring AI technologies and integrating intelligent features into applications
 
 ---
 
-## ![Featured Projects](https://img.shields.io/badge/▣-PROJECTS-172B45?style=flat-square&labelColor=26384D) Featured Projects
+## ![Featured Projects](https://img.shields.io/badge/▣-PROJECTS-172B45?style=flat-square&labelColor=26384D)
 
-<div align="center"><sub>SELECTED WORKS  /  PROJECT PORTFOLIO</sub></div>
+<div align="center"><sub>SELECTED PROJECTS  /  PORTFOLIO</sub></div>
 
-<div align="center">
-
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
 ### [Amaya POS](https://github.com/Fushitowa/amaya)
-**Point-of-Sale & Inventory**
-
-Cafe operations with sales, stock tracking, costing, and reports.
-
+<strong>Point-of-Sale &amp; Inventory</strong>
+<p>Cafe operations with sales, stock tracking, costing, and reports.</p>
 <sub>React · Express · MariaDB · Python</sub>
-
-[View project →](https://github.com/Fushitowa/amaya)
 
 </td>
 <td width="50%" valign="top">
 
 ### [Arisa AI](https://github.com/Fushitowa/Arisa)
-**AI Desktop Assistant**
-
-Voice and text assistant with memory, tasks, and desktop tools.
-
+<strong>AI Desktop Assistant</strong>
+<p>Voice and text assistant with memory, tasks, and desktop tools.</p>
 <sub>Node.js · Python · Groq API</sub>
-
-[View project →](https://github.com/Fushitowa/Arisa)
 
 </td>
 </tr>
@@ -135,29 +125,23 @@ Voice and text assistant with memory, tasks, and desktop tools.
 <td width="50%" valign="top">
 
 ### [Foreverly](https://github.com/Fushitowa/Foreverly)
-**Wedding Planning & Booking**
-
-Admin and customer portals for wedding planning and bookings.
-
+<strong>Wedding Planning &amp; Booking</strong>
+<p>Admin and customer portals for wedding planning and bookings.</p>
 <sub>React · Vite · Supabase · PostgreSQL</sub>
-
-[View project →](https://github.com/Fushitowa/Foreverly)
 
 </td>
 <td width="50%" valign="top">
 
 ### [MediTrack 2.0](https://github.com/Fushitowa/Meditrack_2.0)
-**Clinic Management**
-
-Clinic workspaces, account management, and patient appointments.
-
+<strong>Clinic Management</strong>
+<p>Clinic workspaces, account management, and patient appointments.</p>
 <sub>React · TypeScript · Supabase · PostgreSQL</sub>
-
-[View project →](https://github.com/Fushitowa/Meditrack_2.0)
 
 </td>
 </tr>
 </table>
+
+<div align="center">
 
 [![Explore all repositories](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-405A78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa?tab=repositories)
 
