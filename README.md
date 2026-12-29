@@ -1,5 +1,7 @@
 <div align="center">
 
+<sub>✦ THE DEVELOPER'S CHRONICLE · ADVENTURER PROFILE ✦</sub>
+
 # FUSHITOWA
 
 **WEB & SOFTWARE DEVELOPER**
@@ -15,23 +17,29 @@ Building practical web applications, business systems, and AI-powered tools.
 
 </p>
 
-[About](#about) · [Skills](#technical-skills) · [Projects](#featured-projects) · [Achievements](#achievements--highlights) · [Stats](#github-stats) · [Contact](#lets-connect)
+[About](#-about) · [Skills](#-technical-skills) · [Projects](#-featured-projects) · [Achievements](#-achievements--highlights) · [Stats](#-github-stats) · [Contact](#-lets-connect)
 
 </div>
 
 ---
 
-## About
+## ✦ About
+
+<div align="center"><sub>━━━━━━━━━━━━━━ ✧ WHO I AM ✧ ━━━━━━━━━━━━━━</sub></div>
 
 I'm **Kent “Fushi”**, a student developer focused on creating useful, user-friendly software. I enjoy turning ideas into working applications and continuously improving my skills through hands-on projects.
 
-## What I Build
+## ⚔ What I Build
+
+<div align="center"><sub>THE CRAFTS OF THE GUILD</sub></div>
 
 | Web Development | Software Development |
 |:--|:--|
 | Responsive interfaces, full-stack apps, and business platforms. | Desktop applications, database-driven systems, and AI integrations. |
 
-## Technical Skills
+## ✧ Technical Skills
+
+<div align="center"><sub>THE SKILL GRIMOIRE · TOOLS OF CREATION</sub></div>
 
 **Languages**
 
@@ -70,7 +78,9 @@ I'm **Kent “Fushi”**, a student developer focused on creating useful, user-f
 
 ---
 
-## Featured Projects
+## 🏰 Featured Projects
+
+<div align="center"><sub>SELECTED WORKS · BUILT THROUGH CURIOSITY AND CODE</sub></div>
 
 <div align="center">
 
@@ -135,7 +145,9 @@ Clinic workspaces, account management, and patient appointments.
 
 ---
 
-## Achievements & Highlights
+## 🏆 Achievements & Highlights
+
+<div align="center"><sub>GUILD RECORD · PROGRESS EARNED THROUGH BUILDING</sub></div>
 
 <table>
 <tr>
@@ -185,7 +197,9 @@ Clinic workspaces, account management, and patient appointments.
 
 ---
 
-## GitHub Stats
+## 📊 GitHub Stats
+
+<div align="center"><sub>ADVENTURER'S RECORD · CONTRIBUTIONS AND ACTIVITY</sub></div>
 
 <div align="center">
 
@@ -198,7 +212,9 @@ Clinic workspaces, account management, and patient appointments.
 
 ---
 
-## Let's Connect
+## ✉ Let's Connect
+
+<div align="center"><sub>OPEN QUESTS · COLLABORATION AND OPPORTUNITIES</sub></div>
 
 Interested in working together, discussing a project, or sharing ideas? Feel free to reach out through my GitHub profile.
 
