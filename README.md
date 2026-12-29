@@ -1,16 +1,122 @@
-## Hi there 👋
+# 💙 Fushi | IT Student & Developer
 
-<!--
-**Fushitowa/Fushitowa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- ================= HEADER ================= -->
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123D70,100:2196F3&height=200&section=header&text=Hi,%20I'm%20Fushi!&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=IT%20Student%20%7C%20Developer%20%7C%20Tech%20Enthusiast&descAlignY=60&descSize=16" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;IT+Student+%26+Developer;Learning+Something+New+Every+Day;Turning+Ideas+Into+Code!" alt="Typing SVG"/>
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=Fushitowa&label=PROFILE+VIEWS&color=1E90FF&style=for-the-badge)
+
+[![GitHub followers](https://img.shields.io/github/followers/Fushitowa?label=Followers&style=for-the-badge&color=0969DA&logo=github)](https://github.com/Fushitowa)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+Hello! I'm **Fushi**, an IT student and aspiring developer who enjoys exploring technology and creating things with code.
+
+- 🎓 IT Student passionate about technology.
+- 💻 Interested in software and web development.
+- 🚀 Building projects and improving my programming skills.
+- 🤖 Exploring modern technologies and development tools.
+- 🎨 Anime enthusiast who loves creative digital designs.
+- 🌱 Always learning and experimenting with new ideas.
+
+> "Every expert was once a beginner. Keep learning, keep coding!"
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### 💻 Languages
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,java,c&theme=dark" />
+
+</div>
+
+### ⚙️ Tools & Platforms
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,windows,linux&theme=dark" />
+
+</div>
+
+<!-- Remove technologies you don't use and add your own. -->
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fushitowa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fushitowa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Fushitowa&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" />
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Fushitowa&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<!-- Replace these examples with your actual repositories. -->
+
+<div align="center">
+
+<a href="https://github.com/Fushitowa">
+
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Fushitowa&repo=YOUR_REPOSITORY_1&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+
+</a>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/Fushitowa">
+<img src="https://img.shields.io/badge/GitHub-Fushitowa-181717?style=for-the-badge&logo=github" />
+</a>
+
+<!-- Add your other social links here when ready. -->
+
+</div>
+
+---
+
+<div align="center">
+
+### 💙 Thanks for visiting my profile!
+
+**Keep learning. Keep building. Keep creating.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:123D70,100:2196F3&height=120&section=footer" width="100%"/>
+
+</div>
