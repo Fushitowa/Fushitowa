@@ -17,15 +17,11 @@
 </div>
 ---
 
-## ![About](https://img.shields.io/badge/◈-ABOUT-172B45?style=flat-square&labelColor=26384D) About
+## ![About](https://img.shields.io/badge/◈-ABOUT-172B45?style=flat-square&labelColor=26384D)
 
 <div align="center"><sub>PROFILE OVERVIEW</sub></div>
 
-I'm **Kent “Fushi”**, a student developer currently studying at **ACLC College of Bukidnon**. I'm passionate about web development and software engineering, with a particular interest in building practical applications that solve real problems.
-
-Through hands-on projects, I explore the full development process—from designing user interfaces and building backend functionality to integrating databases and deploying applications. My work includes business and management systems, multi-portal platforms, and AI-powered tools.
-
-I'm continuously learning, refining my skills, and taking on new challenges as I work toward becoming a well-rounded developer.
+I am an aspiring Software Developer and currently a student with a strong passion for web and application development. I focus on creating modern, responsive, and user-friendly digital solutions while continuously expanding my technical knowledge. I enjoy solving problems, exploring emerging technologies, and turning creative ideas into functional applications. Committed to continuous learning and growth, I aim to develop innovative solutions and build a successful career in software development.
 
 ## ![What I Build](https://img.shields.io/badge/⌘-BUILD-172B45?style=flat-square&labelColor=26384D) What I Build
 
