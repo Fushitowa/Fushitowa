@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="1800" viewBox="0 0 24 1800" preserveAspectRatio="none" role="img" aria-labelledby="title desc">
+<title id="title">Animated elemental side frame</title>
+<desc id="desc">A narrow vertical arcane border with flowing blue, wind, earth, and fire energy.</desc>
+<defs>
+  <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#55C9FF" stop-opacity=".2"/><stop offset=".24" stop-color="#55C9FF"/><stop offset=".5" stop-color="#77E7D2"/><stop offset=".76" stop-color="#C8A86A"/><stop offset="1" stop-color="#FF8759" stop-opacity=".2"/>
+  </linearGradient>
+  <filter id="glow" x="-150%" y="-10%" width="400%" height="120%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+  .stream{stroke-dasharray:8 18;animation:flow 7s linear infinite}
+  .inner{stroke-dasharray:2 12;animation:flow 11s linear infinite reverse}
+  .gem{animation:pulse 3.4s ease-in-out infinite}
+  @keyframes flow{to{stroke-dashoffset:-156}}
+  @keyframes pulse{0%,100%{opacity:.28}50%{opacity:.9}}
+  @media(prefers-reduced-motion:reduce){.stream,.inner,.gem{animation:none}}
+</style>
+<path d="M12 0V1800" stroke="#4F8CB7" stroke-opacity=".35" stroke-width="1"/>
+<path class="stream" d="M12 0V1800" stroke="url(#river)" stroke-width="1.6" fill="none" filter="url(#glow)"/>
+<path class="inner" d="M5 0V1800M19 0V1800" stroke="#9FD5FF" stroke-opacity=".38" stroke-width=".7" fill="none"/>
+<g class="gem" fill="#C9E9FF" stroke="#69BDF5" stroke-width=".8">
+  <path d="M12 160L17 168L12 176L7 168Z"/><path d="M12 520L17 528L12 536L7 528Z"/>
+  <path d="M12 880L17 888L12 896L7 888Z"/><path d="M12 1240L17 1248L12 1256L7 1248Z"/>
+  <path d="M12 1600L17 1608L12 1616L7 1608Z"/>
+</g>
+</svg>
