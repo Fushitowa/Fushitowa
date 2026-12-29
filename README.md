@@ -164,20 +164,20 @@ Exploring AI technologies and integrating intelligent features into applications
 
 ---
 
-## ![Contact](https://img.shields.io/badge/↗-CONTACT-172B45?style=flat-square&labelColor=26384D) Let’s Connect
+## ![Contact](https://img.shields.io/badge/↗-CONTACT-172B45?style=flat-square&labelColor=26384D)
 
 <div align="center"><sub>CONTACT  /  COLLABORATION</sub></div>
 
-Interested in working together, discussing a project, or sharing ideas? Feel free to reach out through my GitHub profile.
+<p align="center">For collaborations, project discussions, or questions, reach out through any of the links below.</p>
 
 <div align="center">
+<a href="https://github.com/Fushitowa" title="GitHub"><img src="https://cdn.simpleicons.org/github/D5DCE5" alt="GitHub" height="32"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.facebook.com/kentoy2136" title="Facebook"><img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook" height="32"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/_k3ntoyyy/" title="Instagram"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" height="32"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://discord.com/users/579209158541443073" title="Discord"><img src="https://cdn.simpleicons.org/discord/5865F2" alt="Discord" height="32"/></a>
+</div>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Fushitowa-202B3A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa)
-[![Projects](https://img.shields.io/badge/Portfolio-View_Projects-405A78?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Fushitowa?tab=repositories)
-
-<br/>
-
-
+<div align="center">
 
 **FUSHITOWA** · *Build with purpose. Improve with every commit.*
 
