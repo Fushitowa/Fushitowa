@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/fushitowa-header.svg" alt="Fushitowa — Web and Software Developer" width="100%"/>
+<img src="./assets/fushitowa-header-fantasy.svg" alt="Fushitowa — Web and Software Developer" width="100%"/>
 
 <sub><b>KENT “FUSHI”</b> &nbsp; · &nbsp; STUDENT DEVELOPER</sub>
 
