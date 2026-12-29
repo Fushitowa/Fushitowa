@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Fushitowa — Developer Guild Archive</title>
+<desc id="desc">A dark fantasy-inspired developer banner with an arcane crest, layered blue geometry, and silver-blue typography.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050D1B"/><stop offset=".55" stop-color="#0B1D35"/><stop offset="1" stop-color="#172A40"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8BCBFF"/><stop offset=".5" stop-color="#398DCE"/><stop offset="1" stop-color="#B7D7F1"/></linearGradient>
+  <linearGradient id="silver" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#A8B8C9"/><stop offset=".5" stop-color="#F0F5FA"/><stop offset="1" stop-color="#91A8BE"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8BBDE8" stroke-opacity=".07" stroke-width="1"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+<path d="M0 285L250 110 430 360H0Z" fill="#1B3C5D" opacity=".23"/>
+<path d="M1200 0H900L1070 170 1200 110Z" fill="#315B7F" opacity=".18"/>
+<path d="M0 18H1200M0 342H1200" stroke="#6BADE0" stroke-opacity=".35"/>
+<path d="M32 42H250L285 77M1168 318H950L915 283" fill="none" stroke="#6BADE0" stroke-opacity=".5" stroke-width="1.5"/>
+<g transform="translate(170 180)" filter="url(#glow)">
+  <circle r="91" fill="none" stroke="url(#blue)" stroke-width="2" opacity=".85"/>
+  <circle r="76" fill="none" stroke="#78B8E8" stroke-opacity=".55" stroke-dasharray="3 9"/>
+  <path d="M0-66L17-17 66 0 17 17 0 66-17 17-66 0-17-17Z" fill="none" stroke="url(#silver)" stroke-width="2"/>
+  <path d="M0-49L12-12 49 0 12 12 0 49-12 12-49 0-12-12Z" fill="#102944" stroke="#6DB6EE" stroke-width="1.5"/>
+  <path d="M0-27L8-8 27 0 8 8 0 27-8 8-27 0-8-8Z" fill="url(#blue)"/>
+  <path d="M-103 0H-76M76 0H103M0-103V-76M0 76V103" stroke="#9CC9EA" stroke-width="2"/>
+</g>
+<g fill="#8ABFE8" opacity=".8">
+  <path d="M360 78l5 12 12 5-12 5-5 12-5-12-12-5 12-5Z"/>
+  <path d="M1030 240l4 9 9 4-9 4-4 9-4-9-9-4 9-4Z"/>
+  <circle cx="1090" cy="83" r="2"/><circle cx="980" cy="112" r="2"/><circle cx="420" cy="270" r="2"/>
+</g>
+<g font-family="Segoe UI, Arial, sans-serif">
+  <text x="330" y="112" fill="#8BBFE8" font-size="15" letter-spacing="5">THE DEVELOPER GUILD  /  PROFILE ARCHIVE</text>
+  <text x="326" y="196" fill="url(#silver)" font-size="68" font-weight="700" letter-spacing="5">FUSHITOWA</text>
+  <path d="M332 220H930" stroke="url(#blue)" stroke-width="2"/>
+  <text x="332" y="257" fill="#D5E0EA" font-size="21" letter-spacing="4">WEB &amp; SOFTWARE DEVELOPER</text>
+  <text x="332" y="297" fill="#91A9BF" font-size="15" letter-spacing="2">KENT “FUSHI”  ·  STUDENT DEVELOPER  ·  ACLC COLLEGE OF BUKIDNON</text>
+</g>
+<path d="M1120 42l18 18-18 18-18-18Z" fill="none" stroke="#79B8E7" stroke-opacity=".55"/>
+<path d="M1120 302l18 18-18 18-18-18Z" fill="none" stroke="#79B8E7" stroke-opacity=".55"/>
+</svg>
